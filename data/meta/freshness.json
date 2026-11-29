@@ -1,5 +1,5 @@
 {
-  "verificadoEm": "2026-11-28T15:17:07.857Z",
+  "verificadoEm": "2026-11-29T15:18:54.064Z",
   "estado": "ok",
   "series": [
     {
@@ -275,8 +275,8 @@
     {
       "id": "pmd-gasoleo-diario",
       "fonte": "DGEG — Preços dos Combustíveis",
-      "serieAte": "2026-11-27",
-      "esperadoAte": "2026-11-25",
+      "serieAte": "2026-11-28",
+      "esperadoAte": "2026-11-26",
       "frequencia": "diaria",
       "estado": "em-dia",
       "atrasoPeriodos": 0
@@ -284,8 +284,8 @@
     {
       "id": "pmd-gasolina95-diario",
       "fonte": "DGEG — Preços dos Combustíveis",
-      "serieAte": "2026-11-27",
-      "esperadoAte": "2026-11-25",
+      "serieAte": "2026-11-28",
+      "esperadoAte": "2026-11-26",
       "frequencia": "diaria",
       "estado": "em-dia",
       "atrasoPeriodos": 0
@@ -293,8 +293,8 @@
     {
       "id": "pmd-gpl-diario",
       "fonte": "DGEG — Preços dos Combustíveis",
-      "serieAte": "2026-11-27",
-      "esperadoAte": "2026-11-25",
+      "serieAte": "2026-11-28",
+      "esperadoAte": "2026-11-26",
       "frequencia": "diaria",
       "estado": "em-dia",
       "atrasoPeriodos": 0
