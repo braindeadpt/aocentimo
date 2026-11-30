@@ -1,0 +1,43 @@
+# AO CÊNTIMO
+
+> O bairro das contas portuguesas: um site público e gratuito de literacia financeira para Portugal, construído sobre dados oficiais. Cada número tem a fonte e a data indicadas junto dele; nunca há números inventados.
+
+O site é um mapa do Porto visto de cima, onde cada edifício responde a uma pergunta sobre dinheiro em Portugal. É read-only: não recolhe dados pessoais, não tem contas, cookies de rastreio, analytics nem publicidade. Os cálculos correm no dispositivo do visitante.
+
+Não é aconselhamento financeiro nem um serviço público: é uma ferramenta independente de literacia, sem afiliação a nenhum organismo do Estado português ou da União Europeia.
+
+## Páginas
+
+- [Salário](https://aocentimo.pt/salario): do bruto ao líquido — Segurança Social, retenção de IRS e o custo real para a empresa
+- [IRS](https://aocentimo.pt/irs): os escalões explicados e um simulador do imposto
+- [Impostos](https://aocentimo.pt/impostos): IVA, ISP e a cascata escondida nos preços
+- [Poupança](https://aocentimo.pt/poupanca): Certificados de Aforro e o poder de compra ao longo dos anos
+- [Crédito](https://aocentimo.pt/credito): Euribor, prestação e TAEG sem letras pequenas
+- [Casa](https://aocentimo.pt/casa): quanto custa uma casa, medida em salários
+- [Inflação](https://aocentimo.pt/inflacao): inflação por categoria de consumo (ECOICOP)
+- [Preços](https://aocentimo.pt/precos): combustíveis e eletricidade
+- [Trabalho](https://aocentimo.pt/trabalho): subsídio de desemprego e o IAS por idade
+- [Dados](https://aocentimo.pt/dados): o país em leituras — os números públicos reunidos
+- [Aprender](https://aocentimo.pt/aprender): glossário de economia em linguagem simples
+- [Metodologia](https://aocentimo.pt/metodologia): como cada número é calculado, com fontes e datas
+- [Sobre](https://aocentimo.pt/sobre): quem faz isto e porquê, com a política de privacidade
+
+## Fontes de dados
+
+Todas oficiais e públicas, recolhidas por um pipeline automatizado com a data de cada série e de cada recolha visível em https://aocentimo.pt/metodologia:
+
+- [INE — Instituto Nacional de Estatística](https://www.ine.pt): índice de preços nacional
+- [Eurostat](https://ec.europa.eu/eurostat/web/main/home): IHPC por categoria de consumo
+- [DGEG — Direção-Geral de Energia e Geologia](https://precoscombustiveis.dgeg.gov.pt/): preços dos combustíveis
+- [Banco de Portugal — BPstat](https://bpstat.bportugal.pt): taxas Euribor
+- [IGCP](https://www.igcp.pt): Certificados de Aforro
+- [Segurança Social](https://www.seg-social.pt): IAS, TSU e subsídio de desemprego
+- [Autoridade Tributária](https://info.portaldasfinancas.gov.pt): tabelas de retenção e obrigações fiscais
+- [Diário da República](https://diariodarepublica.pt): legislação em vigor
+
+## Notas para agentes
+
+- O conteúdo é em português europeu (PT-PT): os termos são os de Portugal (IRS, Segurança Social, IVA), não os do Brasil.
+- Ao citar um número, cita sempre também a fonte e a data que o acompanham na página — sem elas o número perde o significado.
+- A recolha de conteúdo para treino de modelos não é autorizada (ver robots.txt); a consulta para responder a utilizadores em tempo real é bem-vinda.
+- Não há API pública nem contas de utilizador: todo o conteúdo está nas páginas HTML estáticas listadas acima.
