@@ -419,12 +419,16 @@ test.describe("P4 · SEO", () => {
     // da P4 veio arrumar
     expect(tipos.filter((t: string) => t === "WebSite")).toHaveLength(1);
     expect(tipos.filter((t: string) => t === "Organization")).toHaveLength(1);
-    // o projecto é de uma pessoa: a Organization aponta a presença
-    // profissional dela (agentsready — sameAs)
+    // a Organization aponta a presença do projecto (o repositório) e
+    // declara o autor como founder — pessoa e organização são entidades
+    // distintas, e o LinkedIn é da pessoa (agentsready — sameAs)
     const org = nos.find(
       (n: { "@type": string }) => n["@type"] === "Organization",
-    ) as { sameAs?: string[] };
-    expect(org.sameAs).toContain("https://www.linkedin.com/in/pedropovoas/");
+    ) as { sameAs?: string[]; founder?: { sameAs?: string[] } };
+    expect(org.sameAs).toContain("https://github.com/braindeadpt/aocentimo");
+    expect(org.founder?.sameAs).toContain(
+      "https://www.linkedin.com/in/pedropovoas/",
+    );
   });
 
   test("as migalhas só existem onde há «Voltar ao bairro»", async ({

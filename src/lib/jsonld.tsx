@@ -19,9 +19,16 @@ const ORG = {
   "@type": "Organization",
   "@id": ORG_ID,
   name: "AO CÊNTIMO",
-  // o projecto é de uma pessoa — a presença profissional dela é a
-  // presença da casa (agentsready: sameAs no Organization)
-  sameAs: ["https://www.linkedin.com/in/pedropovoas/"],
+  // o sameAs da Organization é a presença do PROJECTO — o repositório.
+  // O autor é uma pessoa, não a organização: declará-la aqui fundia
+  // as duas identidades nos grafos de conhecimento (nota do CodeRabbit,
+  // correcta). O autor vai em `founder`, com o LinkedIn que o dono
+  // escolheu publicar — sem nome nem email, que ele não escolheu.
+  sameAs: ["https://github.com/braindeadpt/aocentimo"],
+  founder: {
+    "@type": "Person",
+    sameAs: ["https://www.linkedin.com/in/pedropovoas/"],
+  },
 } as const;
 const BASE = SITE_URL;
 
