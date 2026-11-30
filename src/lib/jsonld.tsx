@@ -61,7 +61,6 @@ export function breadcrumb(
   tracos: readonly { nome: string; rota: string }[]
 ) {
   return {
-    "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: tracos.map((t, i) => ({
       "@type": "ListItem",
@@ -69,6 +68,27 @@ export function breadcrumb(
       name: t.nome,
       item: `${BASE}${t.rota}`,
     })),
+  };
+}
+
+/**
+ * A página ela mesma, declarada — todo o documento tem um nome e um
+ * endereço, e é isso que um crawler procura quando pergunta «que
+ * página é esta». Emitida como NÓ (sem `@context`): entra no `@graph`
+ * da `Pagina` junto das migalhas, ou embrulhada em documento próprio
+ * nas páginas sem Pagina (/metodologia, /sobre, /estilo).
+ *
+ * O `isPartOf` aponta para o `#website` declarado na home — os `@id`
+ * são globais, o crawler cose os documentos.
+ */
+export function webPage(nome: string, rota: string) {
+  return {
+    "@type": "WebPage",
+    "@id": `${BASE}${rota}`,
+    name: nome,
+    url: `${BASE}${rota}`,
+    inLanguage: "pt-PT",
+    isPartOf: { "@id": `${BASE}/#website` },
   };
 }
 

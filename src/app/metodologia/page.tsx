@@ -5,6 +5,7 @@ import { loadFontes, loadFreshness } from "@/lib/data";
 import { comUnidade, fmtData } from "@/lib/format";
 import { OrbeEstado, type EstadoOrbe } from "@/components/OrbeEstado";
 import { TituloPagina } from "@/components/Voo";
+import { JsonLd, webPage } from "@/lib/jsonld";
 
 export const metadata: Metadata = metaDeRota("/metodologia");
 
@@ -115,6 +116,7 @@ export default function MetodologiaPage() {
 
   return (
     <div className="rt5 mx-auto max-w-5xl px-5 pt-14">
+      <JsonLd data={{ "@context": "https://schema.org", ...webPage("Metodologia e fontes", "/metodologia") }} />
       <p className="kicker">Transparência</p>
       <TituloPagina rota="/metodologia">Metodologia e fontes</TituloPagina>
       <p className="lede mt-5">

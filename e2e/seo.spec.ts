@@ -292,6 +292,43 @@ test.describe("P4 · SEO", () => {
     expect(llms).toContain("treino de modelos não é autorizada");
   });
 
+  test("todas as rotas anunciam o llms.txt e declaram-se como WebPage", async ({
+    request,
+  }) => {
+    for (const rota of ROTAS) {
+      const html = await (await request.get(rota)).text();
+      // llms.txt v2 discovery — rel=describedby no <head> de todas as páginas
+      expect(html, rota).toContain(`rel="describedby"`);
+      expect(html, rota).toContain("/llms.txt");
+      // a página declara-se com nome e endereço. Na home o papel é do
+      // WebSite (casaESite) — nas outras rotas é o nó WebPage.
+      if (rota === "/") {
+        expect(html).toContain('"@type":"WebSite"');
+      } else {
+        expect(html, rota).toContain('"@type":"WebPage"');
+        expect(html, rota).toContain(`"url":"${SITE_URL}${rota}"`);
+      }
+    }
+  });
+
+  test("o sitemap.md existe com títulos e links para as rotas", async ({
+    request,
+  }) => {
+    const res = await request.get("/sitemap.md");
+    expect(res.status()).toBe(200);
+    const md = await res.text();
+    // a especificação quer headings + links — e o documento é gerado do
+    // sitemap.xml, por isso as rotas têm de lá estar todas
+    expect(md).toMatch(/^# /m);
+    expect(md).toMatch(/^## Páginas/m);
+    expect(md).toMatch(/^## Glossário/m);
+    for (const rota of ["/salario", "/irs", "/credito", "/metodologia"]) {
+      expect(md).toContain(`](${SITE_URL}${rota})`);
+    }
+    // e pelo menos um termo do glossário, com o título real da página
+    expect(md).toContain(`](${SITE_URL}/aprender/`);
+  });
+
   test("o manifest responde", async ({ request }) => {
 
     const manifest = await request.get("/manifest.webmanifest");
