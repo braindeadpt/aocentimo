@@ -24,16 +24,23 @@ Não é aconselhamento financeiro nem um serviço público: é uma ferramenta in
 
 ## Fontes de dados
 
-Todas oficiais e públicas, recolhidas por um pipeline automatizado com a data de cada série e de cada recolha visível em https://aocentimo.pt/metodologia:
+Todas oficiais e públicas. A frescura de cada série — até onde vai a publicação oficial e quando foi recolhida — está visível em https://aocentimo.pt/metodologia.
 
-- [INE — Instituto Nacional de Estatística](https://www.ine.pt): índice de preços nacional
-- [Eurostat](https://ec.europa.eu/eurostat/web/main/home): IHPC por categoria de consumo
-- [DGEG — Direção-Geral de Energia e Geologia](https://precoscombustiveis.dgeg.gov.pt/): preços dos combustíveis
-- [Banco de Portugal — BPstat](https://bpstat.bportugal.pt): taxas Euribor
-- [IGCP](https://www.igcp.pt): Certificados de Aforro
-- [Segurança Social](https://www.seg-social.pt): IAS, TSU e subsídio de desemprego
-- [Autoridade Tributária](https://info.portaldasfinancas.gov.pt): tabelas de retenção e obrigações fiscais
-- [Diário da República](https://diariodarepublica.pt): legislação em vigor
+Recolhidas automaticamente pelo pipeline:
+
+- [Eurostat — IHPC](https://ec.europa.eu/eurostat/web/main/home): inflação por categoria de consumo (COICOP), recolha mensal — é a fonte da inflação no site
+- [Banco de Portugal — BPstat](https://bpstat.bportugal.pt): Euribor média mensal (1, 3, 6 e 12 meses), recolha diária
+- [DGEG — Direção-Geral de Energia e Geologia](https://precoscombustiveis.dgeg.gov.pt/): preço médio nacional dos combustíveis, recolha diária
+
+Curadas manualmente a partir da legislação, versionadas por ano e revistas a cada Orçamento do Estado:
+
+- [Autoridade Tributária](https://info.portaldasfinancas.gov.pt) e [Diário da República](https://diariodarepublica.pt): escalões de IRS, tabelas de retenção, IVA e ISP
+- [Segurança Social](https://www.seg-social.pt): IAS, TSU e regras do subsídio de desemprego
+- [IGCP](https://www.igcp.pt): taxas dos Certificados de Aforro em vigor
+
+Validação cruzada e estatísticas regionais:
+
+- [INE — Instituto Nacional de Estatística](https://www.ine.pt): IPC nacional como validação cruzada do IHPC (as metodologias diferem), contas regionais e mercado de trabalho do Norte
 
 ## Notas para agentes
 

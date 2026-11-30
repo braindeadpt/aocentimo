@@ -16,6 +16,14 @@ export const dynamic = "force-static";
  *   para dar. Cada crawler de treino conhecido leva `Disallow: /` —
  *   o grupo mais específico ganha ao `*` no robots.txt.
  *
+ * A mesma postura vai declarada no grupo `*` em `Content-Signal`, a
+ * proposta de directiva da Cloudflare para uso de conteúdo por IA:
+ * `search=yes` (indexação para pesquisa), `ai-input=yes` (o conteúdo
+ * pode entrar no contexto de um modelo para responder a alguém),
+ * `ai-train=no` (não pode treinar modelos). Os crawlers de treino da
+ * lista abaixo nem chegam a precisar dela — levam `Disallow` total —
+ * mas a directiva cobre os que cá não estão nomeados.
+ *
  * Para mudar a postura basta editar as duas listas — o teste em
  * `e2e/seo.spec.ts` fixa um exemplar de cada lado para a mudança não
  * passar em silêncio.
@@ -49,7 +57,13 @@ const BOTS_TREINO = [
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: "*", allow: "/" },
+      {
+        userAgent: "*",
+        allow: "/",
+        other: {
+          "Content-Signal": "search=yes, ai-input=yes, ai-train=no",
+        },
+      },
       ...BOTS_TREINO.map((bot) => ({ userAgent: bot, disallow: "/" })),
       ...BOTS_PESQUISA.map((bot) => ({ userAgent: bot, allow: "/" })),
     ],

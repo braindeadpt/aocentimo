@@ -246,8 +246,12 @@ test.describe("P4 · SEO", () => {
     expect(robots).toContain(`Sitemap: ${SITE_URL}/sitemap.xml`);
 
     // A postura da casa (2026-11-28): pesquisa/retrieval bem-vinda,
-    // recolha para treino não autorizada. Um exemplar de cada lado
-    // fixa a regra — se a postura mudar, muda-se o teste de propósito.
+    // recolha para treino não autorizada — e o mesmo declarado em
+    // Content-Signal no grupo `*`. Um exemplar de cada lado fixa a
+    // regra — se a postura mudar, muda-se o teste de propósito.
+    expect(robots).toContain(
+      "Content-Signal: search=yes, ai-input=yes, ai-train=no",
+    );
     for (const treino of ["GPTBot", "ClaudeBot", "Google-Extended"]) {
       expect(robots).toMatch(
         new RegExp(`User-Agent:\\s*${treino}\\s*\\nDisallow:\\s*/`, "i"),
