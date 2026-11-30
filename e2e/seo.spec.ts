@@ -238,12 +238,61 @@ test.describe("P4 · SEO", () => {
     }
   });
 
-  test("o robots.txt aponta para o sitemap e o manifest responde", async ({
+  test("o robots.txt aponta para o sitemap e separa bots de pesquisa e treino", async ({
     request,
   }) => {
     const robots = await (await request.get("/robots.txt")).text();
     expect(robots).toMatch(/^User-Agent:\s*\*/m);
     expect(robots).toContain(`Sitemap: ${SITE_URL}/sitemap.xml`);
+
+    // A postura da casa (2026-11-28): pesquisa/retrieval bem-vinda,
+    // recolha para treino não autorizada — e o mesmo declarado em
+    // Content-Signal no grupo `*`. Um exemplar de cada lado fixa a
+    // regra — se a postura mudar, muda-se o teste de propósito.
+    expect(robots).toContain(
+      "Content-Signal: search=yes, ai-input=yes, ai-train=no",
+    );
+    for (const treino of ["GPTBot", "ClaudeBot", "Google-Extended"]) {
+      expect(robots).toMatch(
+        new RegExp(`User-Agent:\\s*${treino}\\s*\\nDisallow:\\s*/`, "i"),
+      );
+    }
+    for (const pesquisa of ["OAI-SearchBot", "Claude-User", "PerplexityBot"]) {
+      expect(robots).toMatch(
+        new RegExp(`User-Agent:\\s*${pesquisa}\\s*\\nAllow:\\s*/`, "i"),
+      );
+    }
+  });
+
+  test("o llms.txt dá a um agente o mapa do site e das fontes", async ({
+    request,
+  }) => {
+    const res = await request.get("/llms.txt");
+    expect(res.status()).toBe(200);
+    const llms = await res.text();
+    // A especificação llms.txt: H1, resumo em citação, secções com links.
+    expect(llms).toMatch(/^# AO C[ÊE]NTIMO/m);
+    expect(llms).toMatch(/^> /m);
+    // As rotas de conteúdo têm de lá estar — um mapa que falta metade
+    // das ruas é um mapa errado.
+    for (const rota of [
+      "/salario",
+      "/irs",
+      "/credito",
+      "/inflacao",
+      "/metodologia",
+    ]) {
+      expect(llms).toContain(`https://aocentimo.pt${rota}`);
+    }
+    // E as fontes oficiais — é nelas que um agente deve poder verificar.
+    expect(llms).toContain("bpstat.bportugal.pt");
+    expect(llms).toContain("www.ine.pt");
+    expect(llms).toContain("diariodarepublica.pt");
+    // A postura de treino declarada em linguagem natural, a par do robots.
+    expect(llms).toContain("treino de modelos não é autorizada");
+  });
+
+  test("o manifest responde", async ({ request }) => {
 
     const manifest = await request.get("/manifest.webmanifest");
     expect(manifest.status()).toBe(200);
