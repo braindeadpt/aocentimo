@@ -1,5 +1,5 @@
 {
-  "consultadoEm": "2026-11-23T19:21:14.720Z",
+  "consultadoEm": "2026-11-30T20:22:59.461Z",
   "fontes": [
     {
       "rotulo": "Minutas (atas) da Assembleia Municipal",
@@ -1766,13 +1766,7 @@
       "data": "2026-11-16"
     }
   ],
-  "novos": [
-    {
-      "titulo": "Minuta da Ata, 28.ª reunião, Sessão Extraordinária da Assembleia Municipal do Porto realizada no dia 16 de novembro de 2026.",
-      "url": "https://www.cm-porto.pt/files/uploads/cms/20261116_MinutaAta28_Sess%C3%A3oExtAM_L_signed_signed-anon..pdf",
-      "data": "2026-11-16"
-    }
-  ],
+  "novos": [],
   "destacados": [],
   "accao": "Documento novo da Assembleia Municipal do Porto: abrir docs/VIGILANCIA-IMI-PORTO-2027.md, abrir o PDF e procurar o ponto «fixação das taxas do IMI» (e o IMI Familiar 30/70/140 €). Se a deliberação estiver lá: criar data/fiscal/imi-2027.json conforme a checklist (prazo legal de comunicação à AT: 31 de dezembro, art. 112.º n.º 14 do CIMI)."
 }
