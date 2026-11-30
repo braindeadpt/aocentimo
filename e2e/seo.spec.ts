@@ -242,7 +242,7 @@ test.describe("P4 · SEO", () => {
     request,
   }) => {
     const robots = await (await request.get("/robots.txt")).text();
-    expect(robots).toMatch(/^User-Agent:\s*\*/m);
+    expect(robots).toMatch(/^User-Agent:\s*\*/im);
     expect(robots).toContain(`Sitemap: ${SITE_URL}/sitemap.xml`);
 
     const manifest = await request.get("/manifest.webmanifest");
