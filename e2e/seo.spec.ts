@@ -249,10 +249,16 @@ test.describe("P4 · SEO", () => {
     // recolha para treino não autorizada — e o mesmo declarado em
     // Content-Signal no grupo `*`. Um exemplar de cada lado fixa a
     // regra — se a postura mudar, muda-se o teste de propósito.
+    // A excepção é Google-Extended (2026-11-30, dono): a Google não
+    // separa treino de citação na Gemini, e ser citado é o objectivo.
     expect(robots).toContain(
       "Content-Signal: search=yes, ai-input=yes, ai-train=no",
     );
-    for (const treino of ["GPTBot", "ClaudeBot", "Google-Extended"]) {
+    expect(
+      /User-Agent:\s*Google-Extended\s*\nDisallow/i.test(robots),
+      "Google-Extended não pode estar bloqueado — a excepção é deliberada",
+    ).toBe(false);
+    for (const treino of ["GPTBot", "ClaudeBot", "Meta-ExternalAgent"]) {
       expect(robots).toMatch(
         new RegExp(`User-Agent:\\s*${treino}\\s*\\nDisallow:\\s*/`, "i"),
       );
@@ -413,6 +419,12 @@ test.describe("P4 · SEO", () => {
     // da P4 veio arrumar
     expect(tipos.filter((t: string) => t === "WebSite")).toHaveLength(1);
     expect(tipos.filter((t: string) => t === "Organization")).toHaveLength(1);
+    // o projecto é de uma pessoa: a Organization aponta a presença
+    // profissional dela (agentsready — sameAs)
+    const org = nos.find(
+      (n: { "@type": string }) => n["@type"] === "Organization",
+    ) as { sameAs?: string[] };
+    expect(org.sameAs).toContain("https://www.linkedin.com/in/pedropovoas/");
   });
 
   test("as migalhas só existem onde há «Voltar ao bairro»", async ({

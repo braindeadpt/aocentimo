@@ -53,6 +53,13 @@ export default function SobrePage() {
           >
             braindeadpt
           </a>
+          {" · "}
+          <a
+            href="https://www.linkedin.com/in/pedropovoas/"
+            className="underline decoration-line2 underline-offset-2"
+          >
+            LinkedIn
+          </a>
           .
         </p>
         <p>

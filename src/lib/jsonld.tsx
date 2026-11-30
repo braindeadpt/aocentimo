@@ -15,7 +15,14 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
 }
 
 const ORG_ID = `${SITE_URL}/#organizacao`;
-const ORG = { "@type": "Organization", "@id": ORG_ID, name: "AO CÊNTIMO" } as const;
+const ORG = {
+  "@type": "Organization",
+  "@id": ORG_ID,
+  name: "AO CÊNTIMO",
+  // o projecto é de uma pessoa — a presença profissional dela é a
+  // presença da casa (agentsready: sameAs no Organization)
+  sameAs: ["https://www.linkedin.com/in/pedropovoas/"],
+} as const;
 const BASE = SITE_URL;
 
 /**
