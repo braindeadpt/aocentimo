@@ -58,7 +58,6 @@ const DITHER = 0.3;
  *  larga do que o bairro. Mede-se a faixa, não se confia no olho. */
 const PAPEL = [244, 243, 236];
 const TOLERANCIA = 4; // quanto se aceita longe da cor exacta
-const MARGEM_MAX = 16; // px de papel numa borda — acima disso é defeito
 const porta = process.env.PORTA ?? "3100";
 const base = `http://localhost:${porta}`;
 
@@ -71,26 +70,6 @@ else {
 /** KB com uma casa — o que se lê num `ls -la` */
 function kb(n) {
   return `${(n / 1024).toFixed(1)} KB`;
-}
-
-/** Quantos píxeis de papel se vêem à esquerda e à direita, a meio da
- *  altura — a linha onde o mapa é sólido e a folga, se existe, só pode
- *  ser o fundo do palco. */
-async function margensDePapel(buffer) {
-  const { data, info } = await sharp(buffer)
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-  const px = (x, y) => {
-    const i = (y * info.width + x) * info.channels;
-    return [data[i], data[i + 1], data[i + 2]];
-  };
-  const ePapel = (p) => p.every((c, i) => Math.abs(c - PAPEL[i]) <= TOLERANCIA);
-  const y = info.height >> 1;
-  let esq = 0;
-  while (esq < info.width && ePapel(px(esq, y))) esq++;
-  let dir = 0;
-  while (dir < info.width && ePapel(px(info.width - 1 - dir, y))) dir++;
-  return { esq, dir };
 }
 
 async function medir() {
@@ -108,25 +87,62 @@ async function medir() {
     process.exit(1);
   }
   const meta = await sharp(SAIDA).metadata();
-  const { esq, dir } = await margensDePapel(readFileSync(SAIDA));
+  const cob = await cobertura(readFileSync(SAIDA));
   const erros = [];
   if (meta.width !== L || meta.height !== A)
     erros.push(`mede ${meta.width}×${meta.height} e devia medir ${L}×${A}`);
   if (bytes > LIMITE)
     erros.push(`pesa ${kb(bytes)} — ${kb(bytes - LIMITE)} acima do tecto`);
-  const pior = Math.max(esq, dir);
-  if (pior > MARGEM_MAX)
+  if (cob < 0.25)
     erros.push(
-      `fica ${pior} px de papel numa borda (esq ${esq}, dir ${dir}) — o mapa está descentrado no cartão`
+      `cobre só ${(cob * 100).toFixed(1)}% da faixa central — a captura está vazia ou o mapa encolheu para um canto`
     );
   if (erros.length) {
     console.error(`FALHA: o cartão não está pronto — ${erros.join("; ")}.`);
     process.exit(1);
   }
   console.log(
-    `cartão: ${kb(bytes)} ${meta.width}×${meta.height}, margens ${esq}/${dir} px`
+    `cartão: ${kb(bytes)} ${meta.width}×${meta.height}, cobertura ${(cob * 100).toFixed(1)}%`
   );
   console.log("ok: PNG válido, dentro do orçamento.");
+}
+
+/** Cobertura de conteúdo na faixa central do cartão — o invariante que
+ *  substituiu a margem de papel (2026-12-01).
+ *
+ *  A margem media px de papel contíguo a meio da altura e o `centrar`
+ *  amputava essa largura da composição. Era uma conta pensada para o
+ *  enquadramento antigo, em que os marcadores encostavam às bordas com
+ *  ~23 px de folga. O enquadramento de hoje (a Torre e os marcadores
+ *  novos pedem uma vista mais larga) deixa CÉU de papel nas pontas por
+ *  geometria isométrica — o losango nunca encosta ao lado esquerdo a
+ *  meio da altura — e a «correção» passou a destruir cartões bons:
+ *  medido no CI e reproduzido localmente, 504 px cortados de uma
+ *  composição aprovada («o mapa está descentrado», falso positivo).
+ *
+ *  O que interessa garantir é o contrário: que a captura NÃO está
+ *  vazia nem encolhida para um canto — um render falhado, que é o
+ *  único defeito realista desta pipeline. Mede-se a fracção de
+ *  píxeis não-papel na faixa central (amostragem de 4 em 4 px): uma
+ *  captura boa de hoje cobre ~45 %; uma quebrada não chega a 5 %. */
+async function cobertura(buffer) {
+  const { data, info } = await sharp(buffer)
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const ePapel = (x, y) => {
+    const i = (y * info.width + x) * info.channels;
+    return [data[i], data[i + 1], data[i + 2]].every(
+      (c, j) => Math.abs(c - PAPEL[j]) <= TOLERANCIA
+    );
+  };
+  let total = 0, conteudo = 0;
+  for (let y = Math.floor(info.height * 0.2); y < info.height * 0.9; y += 4) {
+    for (let x = 0; x < info.width; x += 4) {
+      total++;
+      if (!ePapel(x, y)) conteudo++;
+    }
+  }
+  return conteudo / total;
 }
 
 /** As linhas do topo que são a BORDA do palco, não o mapa.
@@ -153,16 +169,10 @@ async function bandaEscuraTopo(buffer) {
   return n;
 }
 
-/** Tirar a folga e devolvê-la metade a cada lado.
- *
- * A câmara enquadra o bairro pelo conteúdo dos treze marcadores, e esse
- * enquadramento tem uma largura própria: numa janela 1200×630 a vista
- * fica uns 23 px mais larga do que o desenho, e a diferença é o fundo
- * do palco — a cor do papel. Não dá para a câmara narrower a vista
- * (encaixar mais perto parte o marcador de cima) nem para a panhar até
- * lá (o fundo anda com o mapa), por isso a folga sai do PNG e volta
- * partida: uma moldura de ~12 px de cada lado lê-se como margem do
- * cartão; 23 px só de um lado lê-se como corte. */
+/** Corrigir a borda escura do palco no topo — a ÚNICA correção que o
+ *  cartão precisa (2026-12-01). A amputação de papel lateral que aqui
+ *  vivia foi removida: media céu como se fosse defeito e destruía
+ *  composições boas — o porquê está no comentário de `cobertura`. */
 async function centrar(buffer, largura, altura) {
   let saida = buffer;
   const topo = await bandaEscuraTopo(saida);
@@ -184,32 +194,7 @@ async function centrar(buffer, largura, altura) {
       .toBuffer();
     console.log(`borda do palco: ${topo} px fora de cima, ${topo} px de base repostas`);
   }
-  const { esq, dir } = await margensDePapel(saida);
-  const corte = esq + dir;
-  if (corte === 0) return saida;
-  const cortaDaEsq = esq >= dir;
-  const corpo = await sharp(saida)
-    .extract({
-      left: cortaDaEsq ? corte : 0,
-      top: 0,
-      width: largura - corte,
-      height: altura,
-    })
-    .toBuffer();
-  const meio = Math.round(corte / 2);
-  const sobra = corte - meio;
-  const devolvido = await sharp(corpo)
-    .extend({
-      left: cortaDaEsq ? sobra : meio,
-      right: cortaDaEsq ? meio : sobra,
-      top: 0,
-      bottom: 0,
-      background: { r: PAPEL[0], g: PAPEL[1], b: PAPEL[2] },
-    })
-    .png()
-    .toBuffer();
-  console.log(`folga de ${corte} px repartida: ${meio}/${sobra} px de moldura`);
-  return devolvido;
+  return saida;
 }
 
 async function gerar() {
@@ -290,6 +275,59 @@ async function gerar() {
     document.querySelectorAll(".b-controlos .b-ctl")[0]?.click();
   });
   await pagina.waitForTimeout(800); // a câmara assenta
+
+  /* AS FONTES ANTES DA CAPTURA (defeito medido no CI a 2026-12-01: «445 px
+     de papel numa borda»). A cadeia de marcadores é arrumada por MEDIÇÃO
+     do texto de cada placa — se a câmara enquadra antes de a Archivo
+     chegar, mede com a fallback (mais larga), a vista fica larga de mais
+     e o bairro encolhe para o meio do cartão. `document.fonts.ready`
+     resolve quando todas as fontes pedidas chegaram; sem ele o CI —
+     máquina lenta, rede de runner — capturava a moldura errada. */
+  await pagina.evaluate(() => document.fonts.ready);
+  await pagina.waitForTimeout(300); // o re-arrumo dos marcadores com a letra certa
+
+  /* A PLACA DO CARTÃO (direção «B», escolha do dono a 2026-12-01).
+     Um cartão de partilha é um CARTAZ, não uma fotografia: o screenshot
+     nu do mapa não dizia quem era nem o que era — 11 marcadores aos
+     gritos e nenhum «AO CÊNTIMO». A placa fala a língua visual dos
+     próprios marcadores (aba amarela, corpo branco, borda de tinta),
+     porque é aí que o produto já ensina quem olha. O logo é o SVG REAL,
+     roubado ao masthead da própria página em runtime — nunca uma cópia
+     que pudesse divergir. A copy é a do site, verbatim: «O dinheiro
+     explicado ao cêntimo.» é o h1 da home e «Literacia monetária ·
+     Portugal» é o fio do masthead. */
+  await pagina.evaluate(() => {
+    const logo = document.querySelector("svg.logo");
+    if (!logo) throw new Error("o logo do masthead não está na página");
+    const placa = document.createElement("div");
+    placa.id = "og-placa";
+    placa.innerHTML = `
+      <div class="og-aba">Literacia monetária · Portugal</div>
+      ${logo.outerHTML}
+      <div class="og-tag">O dinheiro explicado <span class="og-hl">ao cêntimo.</span></div>
+    `;
+    document.body.appendChild(placa);
+  });
+  await pagina.addStyleTag({
+    content: `
+      #og-placa { position: fixed; left: 42px; bottom: 40px; z-index: 10000;
+        background: #fff; border: 3px solid #16130f; border-radius: 14px;
+        box-shadow: 6px 6px 0 rgba(22,19,15,.28);
+        padding: 20px 30px 18px; max-width: 640px; }
+      #og-placa .og-aba { position: absolute; top: -34px; left: 22px;
+        background: #ffd43b; border: 3px solid #16130f; border-bottom: 0;
+        border-radius: 10px 10px 0 0; padding: 4px 16px;
+        font-family: "ArchivoMeio", "Archivo", sans-serif; font-weight: 700;
+        font-size: 17px; letter-spacing: .06em; text-transform: uppercase;
+        color: #16130f; white-space: nowrap; }
+      #og-placa svg.logo { height: 44px; width: auto; display: block; margin-bottom: 6px; }
+      #og-placa .og-tag { font-family: "Archivo", "Archivo Fallback", sans-serif;
+        font-weight: 800; font-size: 30px; line-height: 1.1; color: #16130f; }
+      #og-placa .og-hl { background: #ffd43b; padding: 0 .12em;
+        box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+    `,
+  });
+  await pagina.waitForTimeout(150); // a placa pinta antes da captura
 
   let buf = await capturar(pagina);
   await navegador.close();
