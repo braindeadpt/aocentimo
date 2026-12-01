@@ -294,8 +294,9 @@ test.describe("P4 · SEO", () => {
     expect(llms).toContain("bpstat.bportugal.pt");
     expect(llms).toContain("www.ine.pt");
     expect(llms).toContain("diariodarepublica.pt");
-    // A postura de treino declarada em linguagem natural, a par do robots.
-    expect(llms).toContain("treino de modelos não é autorizada");
+    // A postura de treino declarada em linguagem natural, a par do robots
+    // («não é permitida» — a forma suavizada decidida pelo dono a 2026-12-01).
+    expect(llms).toContain("treino de modelos não é permitida");
   });
 
   test("todas as rotas anunciam o llms.txt e declaram-se como WebPage", async ({

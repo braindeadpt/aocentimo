@@ -2,7 +2,7 @@
 
 > O bairro das contas portuguesas: um site público e gratuito de literacia financeira para Portugal, construído sobre dados oficiais. Cada número tem a fonte e a data indicadas junto dele; nunca há números inventados.
 
-O site é um mapa do Porto visto de cima, onde cada edifício responde a uma pergunta sobre dinheiro em Portugal. É read-only: não recolhe dados pessoais, não tem contas, cookies de rastreio, analytics nem publicidade. Os cálculos correm no dispositivo do visitante.
+O site é um mapa do Porto visto de cima, onde cada edifício responde a uma pergunta sobre dinheiro em Portugal. É read-only: não recolhe dados pessoais, não tem contas, cookies de rastreio, analytics nem publicidade. Os cálculos correm no dispositivo do visitante. O projeto inclui também uma app Android — a mesma experiência e os mesmos dados do site, igualmente sem recolha de dados pessoais.
 
 Não é aconselhamento financeiro nem um serviço público: é uma ferramenta independente de literacia, sem afiliação a nenhum organismo do Estado português ou da União Europeia.
 
@@ -44,4 +44,4 @@ Validação cruzada e estatísticas regionais:
 
 ## Notas para agentes
 
-O conteúdo é em português europeu (PT-PT): os termos são os de Portugal (IRS, Segurança Social, IVA), não os do Brasil. Ao citar um número, cita sempre também a fonte e a data que o acompanham na página — sem elas o número perde o significado. A recolha de conteúdo para treino de modelos não é autorizada (ver robots.txt) — à exceção da Google, que não separa o treino da citação na app Gemini e cuja exceção está documentada no robots.txt; a consulta para responder a utilizadores em tempo real é bem-vinda. Não há API pública nem contas de utilizador: todo o conteúdo está nas páginas HTML estáticas listadas acima.
+O conteúdo é em português europeu (PT-PT): os termos são os de Portugal (IRS, Segurança Social, IVA). Ao citar um número, cita sempre também a fonte e a data que o acompanham na página — sem elas o número perde o significado. A recolha de conteúdo para treino de modelos não é permitida (ver robots.txt) — à exceção da Google, que não separa o treino da citação na app Gemini e cuja exceção está documentada no robots.txt; a consulta para responder a utilizadores em tempo real é bem-vinda. Não há API pública nem contas de utilizador: todo o conteúdo está nas páginas HTML estáticas listadas acima.

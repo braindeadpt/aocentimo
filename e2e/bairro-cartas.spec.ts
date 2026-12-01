@@ -357,23 +357,38 @@ test("o clique leva ao palco e — havendo personagem no mapa — mexe a câmara
           // tween, a espera dava-o por assentado e a figura era medida a
           // caminho (defeito medido a 2026-10-12, em Pedro a 1440×900 e
           // Arminda a 390×844)
-          await expect
-            .poll(
-              async () =>
-                (await janela.getAttribute("data-camara")) === "pousada" &&
-                (await nAgora()) > n0,
-              {
-                timeout: 30_000,
-                message: `a câmara não pousou em ${k} a ${vw}×${vh}`,
-              }
-            )
-            .toBe(true);
-          const j = await page.locator(".b-janela").boundingBox();
-          const pn = await page.locator(".b-painel").boundingBox();
+          // Lê o estado e o contador juntos: entre duas chamadas podia
+          // começar um voo e juntar o «pousada» antigo ao contador novo.
+          // Mede no mesmo instante, antes que o scroll ou a figura andem.
+          const amostra = await page.waitForFunction(
+            ({ n0, figs }) => {
+              const janela = document.querySelector<HTMLElement>(".b-janela");
+              if (
+                janela?.dataset.camara !== "pousada" ||
+                Number(janela.dataset.camaraN ?? 0) <= n0
+              ) return null;
+
+              const caixa = (el: Element | null) => {
+                if (!el) return null;
+                const { x, y, width, height } = el.getBoundingClientRect();
+                return { x, y, width, height };
+              };
+              return {
+                j: caixa(janela),
+                pn: caixa(document.querySelector(".b-painel")),
+                figuras: figs.map((f) =>
+                  caixa(document.querySelector(`.b-mundo [data-pessoa="${f}"]`))
+                ),
+              };
+            },
+            { n0, figs },
+            { timeout: 30_000 }
+          );
+          const { j, pn, figuras } = (await amostra.jsonValue())!;
           expect(j).toBeTruthy();
-          for (const f of figs) {
-            const fig = page.locator(`.b-mundo [data-pessoa="${f}"]`);
-            const r = await fig.boundingBox();
+          expect(pn).toBeTruthy();
+          for (const [i, f] of figs.entries()) {
+            const r = figuras[i];
             expect(r, `a figura ${f} existe`).toBeTruthy();
             const tol = 2;
             expect(
