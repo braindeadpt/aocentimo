@@ -1440,3 +1440,47 @@ corrida boa, ou seja: um gate só na mediana teria deixado passar a
 regressão. O arrasto em si também ficou mais honesto: os 3 s medidos passam
 a ser 3 s de gesto contínuo (antes eram ~0,5 s de movimentos e 2,5 s de
 mapa parado contados como arrasto).
+
+### O cartão de partilha passou a dizer quem é — 2026-12-01
+
+O dono mediu o cartão com os olhos de quem recebe um link no WhatsApp:
+«o hero usado na partilha do link é horrível». E era — não por fealdade do
+desenho mas por falta de ofício de cartaz: um screenshot nu do mapa, sem o
+nome do site, sem dizer o que era, com onze marcadores aos gritos ao mesmo
+tempo. Um cartão de partilha é um cartaz, não uma fotografia.
+
+Desenharam-se três direções em maquete (renderizadas com as fontes e o
+logo reais do site, sobre a captura viva do mapa): **A** cartaz editorial
+(masthead em papel, faixa de mapa em baixo), **B** janela com placa (o
+bairro inteiro como hoje, com uma placa estilo-marcador por cima: aba
+amarela «Literacia monetária · Portugal», o logotipo e o h1 da home),
+**C** capa partida (painel editorial à esquerda, mapa com zoom à direita).
+O dono escolheu a **B** — o produto é o mapa, e escondê-lo ou fragmentá-lo
+traía o que o site é; a placa fala a língua visual dos próprios
+marcadores, por isso não é um autocolante estranho colado por cima.
+
+Implementação em `scripts/_og-bairro.mjs`: a placa injeta-se no DOM antes
+da captura e o logo é o SVG **real**, roubado ao masthead da própria
+página em runtime — nunca uma cópia que pudesse divergir. A copy é 100 %
+reutilizada do site: «O dinheiro explicado ao cêntimo.» é o h1 da home,
+«Literacia monetária · Portugal» é o fio do masthead.
+
+**E a oportunidade apanhou dois defeitos mais fundos na pipeline:**
+
+1. **A corrida das fontes, finalmente morta.** O CI falhava há semanas com
+   «445 px de papel numa borda» e publicava sempre o PNG commitado. A
+   cadeia de marcadores arruma-se por MEDIÇÃO do texto de cada placa, e a
+   câmara enquadrava antes de a Archivo chegar — com a fallback, mais
+   larga, a vista ficava larga de mais. `document.fonts.ready` passou a
+   anteceder a captura.
+2. **O `centrar` amputava composições boas.** A margem de papel media céu
+   como se fosse defeito — o losango isométrico nunca encosta ao lado
+   esquerdo a meio da altura, por geometria — e «corrigia» cortando 504 px
+   de uma composição aprovada. Nasceu para um enquadramento antigo em que
+   os marcadores encostavam às bordas (~23 px de folga); o enquadramento
+   de hoje, com a Torre e os marcadores novos, é mais largo. A amputação
+   saiu; a validação passou a ser **cobertura de conteúdo na faixa
+   central** (≥ 25 % — uma captura boa cobre ~45-55 %; um render falhado
+   não chega a 5 %), que é o único defeito realista desta pipeline.
+
+Medido: 103,8 KB, 1200×630, cobertura 53,5 % — o tecto continua 250 KB.

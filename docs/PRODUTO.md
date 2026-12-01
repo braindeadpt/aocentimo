@@ -497,8 +497,12 @@ Sub-escalas fora do cromado mas dentro do sistema: `--text-svg-*`
 typesetting próprio). Impressão usa `--text-impressao` (pt de papel,
 não rem). O cartão de partilha (`og:image`) deixou de ser raster gerado
 em runtime: é `public/og-bairro.png`, 1200×630, tirado do mapa da home
-em «Dia» com os marcadores à vista (`scripts/_og-bairro.mjs`). A escala
-tipográfica do cartão deixou de ser código — passa a ser o desenho.
+em «Dia» com os marcadores à vista, e com a placa de identidade por cima
+no canto inferior esquerdo — aba amarela, o logotipo e o h1 da home na
+língua visual dos próprios marcadores (direção «B», escolha do dono a
+2026-12-01; `scripts/_og-bairro.mjs`). O texto do cartão não usa a
+escala tipográfica do documento: a dos placas é o desenho dos
+marcadores, a da placa nova é medida à mão para o cartaz de 1200×630.
 
 ### Lettering — número, sinal e unidade (1B-02)
 
