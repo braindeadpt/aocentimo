@@ -249,10 +249,16 @@ test.describe("P4 · SEO", () => {
     // recolha para treino não autorizada — e o mesmo declarado em
     // Content-Signal no grupo `*`. Um exemplar de cada lado fixa a
     // regra — se a postura mudar, muda-se o teste de propósito.
+    // A excepção é Google-Extended (2026-11-30, dono): a Google não
+    // separa treino de citação na Gemini, e ser citado é o objectivo.
     expect(robots).toContain(
       "Content-Signal: search=yes, ai-input=yes, ai-train=no",
     );
-    for (const treino of ["GPTBot", "ClaudeBot", "Google-Extended"]) {
+    expect(
+      /User-Agent:\s*Google-Extended\s*\nDisallow/i.test(robots),
+      "Google-Extended não pode estar bloqueado — a excepção é deliberada",
+    ).toBe(false);
+    for (const treino of ["GPTBot", "ClaudeBot", "Meta-ExternalAgent"]) {
       expect(robots).toMatch(
         new RegExp(`User-Agent:\\s*${treino}\\s*\\nDisallow:\\s*/`, "i"),
       );
@@ -290,6 +296,43 @@ test.describe("P4 · SEO", () => {
     expect(llms).toContain("diariodarepublica.pt");
     // A postura de treino declarada em linguagem natural, a par do robots.
     expect(llms).toContain("treino de modelos não é autorizada");
+  });
+
+  test("todas as rotas anunciam o llms.txt e declaram-se como WebPage", async ({
+    request,
+  }) => {
+    for (const rota of ROTAS) {
+      const html = await (await request.get(rota)).text();
+      // llms.txt v2 discovery — rel=describedby no <head> de todas as páginas
+      expect(html, rota).toContain(`rel="describedby"`);
+      expect(html, rota).toContain("/llms.txt");
+      // a página declara-se com nome e endereço. Na home o papel é do
+      // WebSite (casaESite) — nas outras rotas é o nó WebPage.
+      if (rota === "/") {
+        expect(html).toContain('"@type":"WebSite"');
+      } else {
+        expect(html, rota).toContain('"@type":"WebPage"');
+        expect(html, rota).toContain(`"url":"${SITE_URL}${rota}"`);
+      }
+    }
+  });
+
+  test("o sitemap.md existe com títulos e links para as rotas", async ({
+    request,
+  }) => {
+    const res = await request.get("/sitemap.md");
+    expect(res.status()).toBe(200);
+    const md = await res.text();
+    // a especificação quer headings + links — e o documento é gerado do
+    // sitemap.xml, por isso as rotas têm de lá estar todas
+    expect(md).toMatch(/^# /m);
+    expect(md).toMatch(/^## Páginas/m);
+    expect(md).toMatch(/^## Glossário/m);
+    for (const rota of ["/salario", "/irs", "/credito", "/metodologia"]) {
+      expect(md).toContain(`](${SITE_URL}${rota})`);
+    }
+    // e pelo menos um termo do glossário, com o título real da página
+    expect(md).toContain(`](${SITE_URL}/aprender/`);
   });
 
   test("o manifest responde", async ({ request }) => {
@@ -376,6 +419,16 @@ test.describe("P4 · SEO", () => {
     // da P4 veio arrumar
     expect(tipos.filter((t: string) => t === "WebSite")).toHaveLength(1);
     expect(tipos.filter((t: string) => t === "Organization")).toHaveLength(1);
+    // a Organization aponta a presença do projecto (o repositório) e
+    // declara o autor como founder — pessoa e organização são entidades
+    // distintas, e o LinkedIn é da pessoa (agentsready — sameAs)
+    const org = nos.find(
+      (n: { "@type": string }) => n["@type"] === "Organization",
+    ) as { sameAs?: string[]; founder?: { sameAs?: string[] } };
+    expect(org.sameAs).toContain("https://github.com/braindeadpt/aocentimo");
+    expect(org.founder?.sameAs).toContain(
+      "https://www.linkedin.com/in/pedropovoas/",
+    );
   });
 
   test("as migalhas só existem onde há «Voltar ao bairro»", async ({

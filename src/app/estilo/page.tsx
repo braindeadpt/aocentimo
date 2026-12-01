@@ -42,6 +42,7 @@ import eur3m from "@data/sources/bpstat/euribor-3m-mensal.json";
 import eur6m from "@data/sources/bpstat/euribor-6m-mensal.json";
 import eur12m from "@data/sources/bpstat/euribor-12m-mensal.json";
 import { TituloPagina } from "@/components/Voo";
+import { JsonLd, webPage } from "@/lib/jsonld";
 
 // indexável de propósito: é peça de portefólio, ligada do rodapé
 export const metadata: Metadata = metaDeRota("/estilo");
@@ -192,6 +193,7 @@ export default function EstiloPage() {
   const E = m.estilo;
   return (
     <div className="rt5 mx-auto max-w-6xl px-5 pt-14 pb-10">
+      <JsonLd data={{ "@context": "https://schema.org", ...webPage("Contrato visual", "/estilo") }} />
       <p className="kicker">Referência viva</p>
       <TituloPagina rota="/estilo">Contrato visual</TituloPagina>
       <p className="lede mt-5">

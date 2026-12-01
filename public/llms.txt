@@ -44,7 +44,4 @@ Validação cruzada e estatísticas regionais:
 
 ## Notas para agentes
 
-- O conteúdo é em português europeu (PT-PT): os termos são os de Portugal (IRS, Segurança Social, IVA), não os do Brasil.
-- Ao citar um número, cita sempre também a fonte e a data que o acompanham na página — sem elas o número perde o significado.
-- A recolha de conteúdo para treino de modelos não é autorizada (ver robots.txt); a consulta para responder a utilizadores em tempo real é bem-vinda.
-- Não há API pública nem contas de utilizador: todo o conteúdo está nas páginas HTML estáticas listadas acima.
+O conteúdo é em português europeu (PT-PT): os termos são os de Portugal (IRS, Segurança Social, IVA), não os do Brasil. Ao citar um número, cita sempre também a fonte e a data que o acompanham na página — sem elas o número perde o significado. A recolha de conteúdo para treino de modelos não é autorizada (ver robots.txt) — à exceção da Google, que não separa o treino da citação na app Gemini e cuja exceção está documentada no robots.txt; a consulta para responder a utilizadores em tempo real é bem-vinda. Não há API pública nem contas de utilizador: todo o conteúdo está nas páginas HTML estáticas listadas acima.

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { metaDeRota } from "@/lib/seo";
 import { m } from "@/lib/messages";
 import { TituloPagina } from "@/components/Voo";
+import { JsonLd, webPage } from "@/lib/jsonld";
 
 export const metadata: Metadata = metaDeRota("/sobre");
 
@@ -12,6 +13,7 @@ export default function SobrePage() {
      contacto reais) e a voz. */
   return (
     <div className="rt5 mx-auto max-w-2xl px-5 pt-14 pb-10">
+      <JsonLd data={{ "@context": "https://schema.org", ...webPage("Porque existe o AO CÊNTIMO", "/sobre") }} />
       <p className="kicker">Sobre</p>
       <TituloPagina rota="/sobre">Porque existe o AO CÊNTIMO</TituloPagina>
       <div className="body-copy mt-8 space-y-5">
@@ -50,6 +52,13 @@ export default function SobrePage() {
             className="underline decoration-line2 underline-offset-2"
           >
             braindeadpt
+          </a>
+          {" · "}
+          <a
+            href="https://www.linkedin.com/in/pedropovoas/"
+            className="underline decoration-line2 underline-offset-2"
+          >
+            LinkedIn
           </a>
           .
         </p>

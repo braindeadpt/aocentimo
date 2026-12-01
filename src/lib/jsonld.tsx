@@ -15,7 +15,21 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
 }
 
 const ORG_ID = `${SITE_URL}/#organizacao`;
-const ORG = { "@type": "Organization", "@id": ORG_ID, name: "AO CÊNTIMO" } as const;
+const ORG = {
+  "@type": "Organization",
+  "@id": ORG_ID,
+  name: "AO CÊNTIMO",
+  // o sameAs da Organization é a presença do PROJECTO — o repositório.
+  // O autor é uma pessoa, não a organização: declará-la aqui fundia
+  // as duas identidades nos grafos de conhecimento (nota do CodeRabbit,
+  // correcta). O autor vai em `founder`, com o LinkedIn que o dono
+  // escolheu publicar — sem nome nem email, que ele não escolheu.
+  sameAs: ["https://github.com/braindeadpt/aocentimo"],
+  founder: {
+    "@type": "Person",
+    sameAs: ["https://www.linkedin.com/in/pedropovoas/"],
+  },
+} as const;
 const BASE = SITE_URL;
 
 /**
@@ -61,7 +75,6 @@ export function breadcrumb(
   tracos: readonly { nome: string; rota: string }[]
 ) {
   return {
-    "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: tracos.map((t, i) => ({
       "@type": "ListItem",
@@ -69,6 +82,27 @@ export function breadcrumb(
       name: t.nome,
       item: `${BASE}${t.rota}`,
     })),
+  };
+}
+
+/**
+ * A página ela mesma, declarada — todo o documento tem um nome e um
+ * endereço, e é isso que um crawler procura quando pergunta «que
+ * página é esta». Emitida como NÓ (sem `@context`): entra no `@graph`
+ * da `Pagina` junto das migalhas, ou embrulhada em documento próprio
+ * nas páginas sem Pagina (/metodologia, /sobre, /estilo).
+ *
+ * O `isPartOf` aponta para o `#website` declarado na home — os `@id`
+ * são globais, o crawler cose os documentos.
+ */
+export function webPage(nome: string, rota: string) {
+  return {
+    "@type": "WebPage",
+    "@id": `${BASE}${rota}`,
+    name: nome,
+    url: `${BASE}${rota}`,
+    inLanguage: "pt-PT",
+    isPartOf: { "@id": `${BASE}/#website` },
   };
 }
 

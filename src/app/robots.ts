@@ -24,6 +24,15 @@ export const dynamic = "force-static";
  * lista abaixo nem chegam a precisar dela — levam `Disallow` total —
  * mas a directiva cobre os que cá não estão nomeados.
  *
+ * **Excepção Google-Extended (2026-11-30, decisão do dono):** a Google
+ * não separa treino de grounding — o mesmo token `Google-Extended`
+ * controla os dois, e bloqueá-lo tirava o site das citações da app
+ * Gemini, não só do treino. Como a citação com fonte é exactamente o
+ * que o site quer, o token sai da lista de bloqueio: aceita-se o treino
+ * pela Google como custo de ser citado na Gemini. Não afecta Search nem
+ * AI Overviews (controlo separado na Search Console). Se a Google um
+ * dia separar os dois usos, a excepção revê-se.
+ *
  * Para mudar a postura basta editar as duas listas — o teste em
  * `e2e/seo.spec.ts` fixa um exemplar de cada lado para a mudança não
  * passar em silêncio.
@@ -44,7 +53,6 @@ const BOTS_PESQUISA = [
 const BOTS_TREINO = [
   "GPTBot",
   "ClaudeBot",
-  "Google-Extended",
   "Applebot-Extended",
   "Meta-ExternalAgent",
   "CCBot",

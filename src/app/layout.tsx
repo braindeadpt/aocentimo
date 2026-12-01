@@ -149,6 +149,11 @@ export default function RootLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
+        {/* llms.txt v2 discovery — o mapa do site para agentes, anunciado
+            em todas as páginas. rel=describedby é o mecanismo que a
+            especificação propõe; não há API de metadata do Next para ele,
+            por isso vai aqui à mão. */}
+        <link rel="describedby" href={`${SITE_URL}/llms.txt`} />
       </head>
       <body className="min-h-screen flex flex-col">
         <a href="#conteudo" className="skip-link">

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Children, Fragment, isValidElement, type ReactNode } from "react";
-import { JsonLd, breadcrumb } from "@/lib/jsonld";
+import { JsonLd, breadcrumb, webPage } from "@/lib/jsonld";
 import { m } from "@/lib/messages";
 import { tracosDe, type Traco } from "@/lib/seo";
 import { LinkVoo, TituloPagina } from "@/components/Voo";
@@ -148,12 +148,22 @@ export function Pagina({
 
   return (
     <div className="pagina mx-auto max-w-5xl px-5 pt-14">
-      {/* As migalhas seguem a «Voltar ao bairro»: é essa ligação que
-          diz que a página mora dentro de uma secção do site. Onde não
-          há edifício — /metodologia, /sobre, /estilo — não há degraus
+      {/* Toda a página com rota se declara como WebPage — um crawler
+          que pergunte «que página é esta» tem nome e endereço. As
+          migalhas seguem a «Voltar ao bairro»: é essa ligação que diz
+          que a página mora dentro de uma secção do site. Onde não há
+          edifício — /metodologia, /sobre, /estilo — não há degraus
           para seguir, e uma migalha sem caminho é pior que nenhuma. */}
-      {edificio && rota && (
-        <JsonLd data={breadcrumb(tracosDe(rota, folha))} />
+      {rota && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@graph": [
+              webPage(pergunta, rota),
+              ...(edificio ? [breadcrumb(tracosDe(rota, folha))] : []),
+            ],
+          }}
+        />
       )}
       <section className="pg-nivel" aria-labelledby={`${id}-pergunta`}>
         {edificio && (
