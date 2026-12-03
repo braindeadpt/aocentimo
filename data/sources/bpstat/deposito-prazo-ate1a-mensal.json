@@ -5,8 +5,8 @@
     "dataset": "serie 12519805 (Taxas de juro — Depósitos)",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=12519805&lang=PT",
     "unidade": "percentagem",
-    "recolhidoEm": "2026-12-02T01:43:30.582Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:54.777Z",
+    "serieAte": "2026-10",
     "tituloOficial": "Taxa de juro (TAA) de novos depósitos a prazo até 1 ano dos particulares",
     "periodicidade": "Mensal"
   },
@@ -1150,6 +1150,10 @@
     {
       "t": "2026-09",
       "v": 1.83
+    },
+    {
+      "t": "2026-10",
+      "v": 2.01
     }
   ]
 }

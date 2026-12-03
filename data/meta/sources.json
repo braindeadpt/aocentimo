@@ -211,7 +211,7 @@
     "id": "euribor-1m-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168439&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:26.159Z",
+    "recolhidoEm": "2026-12-03T06:39:50.250Z",
     "serieAte": "2026-10",
     "frequencia": "mensal"
   },
@@ -219,7 +219,7 @@
     "id": "euribor-3m-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168436&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:26.771Z",
+    "recolhidoEm": "2026-12-03T06:39:50.544Z",
     "serieAte": "2026-10",
     "frequencia": "mensal"
   },
@@ -227,7 +227,7 @@
     "id": "euribor-6m-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168438&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:27.149Z",
+    "recolhidoEm": "2026-12-03T06:39:50.867Z",
     "serieAte": "2026-10",
     "frequencia": "mensal"
   },
@@ -235,32 +235,32 @@
     "id": "euribor-12m-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168437&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:27.518Z",
+    "recolhidoEm": "2026-12-03T06:39:51.175Z",
     "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
     "id": "pmd-gasoleo-diario",
     "fonte": "DGEG — Preços dos Combustíveis",
-    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=2101&dataIni=2017-01-01&dataFim=2026-12-02",
-    "recolhidoEm": "2026-12-02T01:43:31.694Z",
-    "serieAte": "2026-12-01",
+    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=2101&dataIni=2017-01-01&dataFim=2026-12-03",
+    "recolhidoEm": "2026-12-03T06:39:55.938Z",
+    "serieAte": "2026-12-02",
     "frequencia": "diaria"
   },
   {
     "id": "pmd-gasolina95-diario",
     "fonte": "DGEG — Preços dos Combustíveis",
-    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=3201&dataIni=2017-01-01&dataFim=2026-12-02",
-    "recolhidoEm": "2026-12-02T01:43:32.255Z",
-    "serieAte": "2026-12-01",
+    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=3201&dataIni=2017-01-01&dataFim=2026-12-03",
+    "recolhidoEm": "2026-12-03T06:39:56.480Z",
+    "serieAte": "2026-12-02",
     "frequencia": "diaria"
   },
   {
     "id": "pmd-gpl-diario",
     "fonte": "DGEG — Preços dos Combustíveis",
-    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=1120&dataIni=2017-01-01&dataFim=2026-12-02",
-    "recolhidoEm": "2026-12-02T01:43:32.465Z",
-    "serieAte": "2026-12-01",
+    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=1120&dataIni=2017-01-01&dataFim=2026-12-03",
+    "recolhidoEm": "2026-12-03T06:39:56.703Z",
+    "serieAte": "2026-12-02",
     "frequencia": "diaria"
   },
   {
@@ -403,64 +403,64 @@
     "id": "taeg-pessoal-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168963&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:27.888Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:51.645Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
     "id": "taeg-pessoal-educacao-saude-energia-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168938&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:28.206Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:51.907Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
     "id": "taeg-pessoal-outros-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168943&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:28.544Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:52.178Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
     "id": "taeg-automovel-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168944&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:28.847Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:52.496Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
     "id": "taeg-automovel-novo-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168942&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:29.153Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:52.862Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
     "id": "taeg-automovel-usado-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168941&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:29.473Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:53.424Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
     "id": "taeg-automovel-ald-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168939&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:29.781Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:53.835Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
     "id": "taeg-renovavel-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168964&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:30.170Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:54.097Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
@@ -595,16 +595,16 @@
     "id": "deposito-prazo-ate1a-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=12519805&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:30.582Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:54.777Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {
     "id": "deposito-prazo-total-mensal",
     "fonte": "Banco de Portugal — BPstat",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=12519807&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:31.123Z",
-    "serieAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:55.365Z",
+    "serieAte": "2026-10",
     "frequencia": "mensal"
   },
   {

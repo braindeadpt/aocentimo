@@ -10,9 +10,9 @@
     "nota": "Aproximação: não conta com impostos. É diferença entre duas séries oficiais, não o juro real de um depósito concreto.",
     "unidade": "pontos_percentuais",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=12519805&lang=PT",
-    "recolhidoEm": "2026-12-02T01:43:33.149Z",
-    "serieAte": "2026-09",
-    "rotuloAte": "2026-09",
+    "recolhidoEm": "2026-12-03T06:39:57.150Z",
+    "serieAte": "2026-10",
+    "rotuloAte": "2026-10",
     "frequencia": "mensal"
   },
   "series": [
@@ -1155,6 +1155,10 @@
     {
       "t": "2026-09",
       "v": -1.8
+    },
+    {
+      "t": "2026-10",
+      "v": -1.91
     }
   ]
 }
