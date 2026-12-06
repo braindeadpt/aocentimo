@@ -3,10 +3,10 @@
     "id": "pmd-gpl-diario",
     "fonte": "DGEG — Preços dos Combustíveis",
     "dataset": "PMD GPL Auto (1120)",
-    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=1120&dataIni=2017-01-01&dataFim=2026-12-05",
+    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=1120&dataIni=2017-01-01&dataFim=2026-12-06",
     "unidade": "eur_litro_media_nacional",
-    "recolhidoEm": "2026-12-05T15:23:44.475Z",
-    "serieAte": "2026-12-04"
+    "recolhidoEm": "2026-12-06T15:26:07.243Z",
+    "serieAte": "2026-12-05"
   },
   "series": [
     {
@@ -14508,6 +14508,10 @@
     {
       "t": "2026-12-04",
       "v": 1.0357
+    },
+    {
+      "t": "2026-12-05",
+      "v": 1.0356
     }
   ]
 }
