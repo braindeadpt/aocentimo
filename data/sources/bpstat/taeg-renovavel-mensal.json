@@ -5,7 +5,7 @@
     "dataset": "serie 13168964 (Crédito aos consumidores)",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168964&lang=PT",
     "unidade": "percentagem_media_mensal",
-    "recolhidoEm": "2026-12-06T15:26:04.745Z",
+    "recolhidoEm": "2026-12-07T18:50:17.131Z",
     "serieAte": "2026-10"
   },
   "series": [
