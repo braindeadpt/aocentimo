@@ -1,14 +1,14 @@
 {
-  "consultadoEm": "2026-12-12T08:22:28.737Z",
+  "consultadoEm": "2026-12-13T23:39:25.223Z",
   "fonteUrl": "https://news.google.com/rss/search?q=ISP+site%3Adiariodarepublica.pt&hl=pt-PT&gl=PT&ceid=PT%3Apt",
   "nota": "Feed RSS do Google Notícias restrito ao DR; o DR não é legível por máquina (só shell JS).",
   "ultimaPortariaFeed": {
-    "numero": "562-A/2026/1",
-    "data": "2026-12-04",
-    "titulo": "Portaria n.º 562-A/2026/1, de 4 de dezembro - Diário da República",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SZlpQUG1HaFQybDVVeHNMaGhqb3M4TksyakVVQ2x3MzZFYlJmdHpBZWRtSmVkUS1PUkJXRnFXWXRlQkJpcjB4TzNlRnUxUTMxRE96NXlnYUwyZkhWdDlvVWxrVDJld1Z4VWNhSXVhWkpBdGdZSGpsb1ln?oc=5"
+    "numero": "563-B/2026/1",
+    "data": "2026-12-11",
+    "titulo": "Portaria n.º 563-B/2026/1, de 11 de dezembro - Diário da República",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Sb1Z6YnUzOXJhdTJlckhlYjNMaV9uaV8tZ3VJd3VvU0hNeDNNQTVKbjJ1cjdTb05SYUZKODYzTXhydUt1RHdxZzdQMDYwaHhQVGJlTXdFX21xX09yQXVUSzk4eTNYbXJLOFBBYVB2LTgwZWJYRnVwTndB?oc=5"
   },
-  "ultimaReportada": "562-A/2026/1",
+  "ultimaReportada": "563-B/2026/1",
   "ispJson": {
     "vigencia": "2026-10-05",
     "portaria": "448-A/2026/1"
@@ -17,10 +17,6 @@
     {
       "titulo": "Revisão e fixação dos valores das taxas do imposto sobre os produtos petrolíferos e energéticos - Diário da República",
       "data": "2023-06-13"
-    },
-    {
-      "titulo": "Resolução n.º 139/2026, de 29 de outubro - Diário da República",
-      "data": "2026-12-02"
     },
     {
       "titulo": "Atualiza a taxa do imposto sobre os produtos petrolíferos e energéticos aplicável ao gasóleo de aquecimento - Diário da República",
@@ -67,10 +63,6 @@
       "data": "2023-06-13"
     },
     {
-      "titulo": "PARTE B PARTE C - Diário da República",
-      "data": "2006-10-02"
-    },
-    {
       "titulo": "1.ª série • SUPLEMENTO - Diário da República",
       "data": "2026-12-04"
     },
@@ -81,10 +73,6 @@
     {
       "titulo": "Decreto-Lei n.º 251/97, de 26 de setembro - Diário da República",
       "data": "2023-06-07"
-    },
-    {
-      "titulo": "4504-(10) MINISTÉRIOS DAS FINANÇAS E DA ECONOMIA - Diário da República",
-      "data": "1999-07-21"
     },
     {
       "titulo": "Atualiza o valor das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos - Diário da República",
@@ -103,20 +91,8 @@
       "data": "2024-02-28"
     },
     {
-      "titulo": "FUNDO DE PENSÕES DOS TRABALHADORES DO INSTITUTO DE SEGUROS DE PORTUGAL - Diário da República",
-      "data": "2024-01-08"
-    },
-    {
-      "titulo": "Deliberação n.º 1478/2002, de 15 de outubro - Diário da República",
-      "data": "2024-01-21"
-    },
-    {
-      "titulo": "PARTE E - Diário da República",
-      "data": "2010-05-25"
-    },
-    {
-      "titulo": "Irregularidades no reembolso de imposto sobre produtos petrolíferos e energéticos - Diário da República",
-      "data": "2023-12-17"
+      "titulo": "Decreto-Lei n.º 124/94, de 18 de maio - Diário da República",
+      "data": "2023-06-20"
     },
     {
       "titulo": "Portaria n.º 669-A/99, de 18 de agosto - Diário da República",
@@ -163,10 +139,6 @@
       "data": "2026-06-16"
     },
     {
-      "titulo": "5158-(125) FINANÇAS E ECONOMIA FINANÇAS E AMBIENTE - Diário da República",
-      "data": "2016-12-30"
-    },
-    {
       "titulo": "Diário da República n.º 189/1992, Série II de 1992-08-18 - Diário da República",
       "data": "2023-08-22"
     },
@@ -185,6 +157,34 @@
     {
       "titulo": "Acordão de 2023-03-02 (Processo nº 990/17.4BELRS), de 2 de março - Diário da República",
       "data": "2023-03-02"
+    },
+    {
+      "titulo": "Decreto-Lei n.º 71/2008, de 15 de abril - Diário da República",
+      "data": "2023-06-06"
+    },
+    {
+      "titulo": "Regime transitório do período de liquidação de desvios e do ajustamento trimestral do preço de banda de regulação secundária - Diário da República",
+      "data": "2026-09-23"
+    },
+    {
+      "titulo": "Medidas excecionais e temporárias de resposta ao aumento dos preços dos combustíveis - Diário da República",
+      "data": "2023-12-28"
+    },
+    {
+      "titulo": "Decreto-Lei n.º 47/2024, de 17 de julho - Diário da República",
+      "data": "2024-07-17"
+    },
+    {
+      "titulo": "Diretiva n.º 20/2024, de 27 de novembro - Diário da República",
+      "data": "2024-11-27"
+    },
+    {
+      "titulo": "Diário da República n.º 98/1994, Série II de 1994-04-28 - Diário da República",
+      "data": "2023-08-31"
+    },
+    {
+      "titulo": "Análise Jurídica - Diário da República",
+      "data": "2026-07-20"
     }
   ],
   "accao": "Há novas: abrir a issue, confirmar cada portaria no DR, ler o art. 2.º e atualizar data/fiscal/isp.json (vigencia, fonte, fonteUrl, ispELitro, nota) com os testes. O alarme nunca é dado.",
@@ -214,12 +214,6 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UT0x1UFVUbTc1alBDX19XOTNZMlBhdjRTVlVzVS00UFJnRloyd3lNU25aT1ZGVDVGSTV5WlFsZ05VcmRZRFRoUGdOR2dUbWZ4dDBHRFYwMUVrSE9MNzVHNlpVUHJITFA5aUhoWDFnSEx1aVR3?oc=5"
     },
     {
-      "numero": "496-A/2026/1",
-      "data": "2026-11-09",
-      "titulo": "Análise Jurídica - Portaria n.º 496-A/2026/1 - Diário da República",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0lxRnpoNHpSc1p5cW9CUVZDUm1oZkNmUTJheVlJZndzLTZFbUFYSXAzNWlnLW1Lal9TdV8wc1hyT1FRMDFyN3BFeEwzS2s0WVlralFBRzJHbUMza3hZZEFJeG1NRU1oMU9xbGpLdktzWFZ1RkViTWhLejRnQnRpVy1nbldJaHVVR1Y1ME02NFo1NnRCbXRtYl94ZVFqaHc?oc=5"
-    },
-    {
       "numero": "501-A/2026/1",
       "data": "2026-11-13",
       "titulo": "Portaria n.º 501-A/2026/1, de 13 de novembro - Diário da República",
@@ -229,7 +223,7 @@
       "numero": "527-A/2026/1",
       "data": "2026-11-20",
       "titulo": "Portaria n.º 527-A/2026/1, de 20 de novembro - Diário da República",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NaG92WDZoc24wem9TVHlkUm5lUlprUk5xZWNRQXBjQzJEMHNDUGE1dUNjaDg0Uk5MR1NsemNQZVUwNFBFX25QRGlRa2VzOFZqQVVweVE1bHZRa2NCckVvZjVWMWZqLXhzTGcwajJsNDY4VUFSRy1tdEpB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16TTVSZ0hNV3hxUU9sV05ZTHdSU2Npb2RjYTB6SUY3LXhfVTZ6eFA1Q0VfUTUzQks0d09qV0tUd1UwX21xdEhENGNzX25XM29oRjI2cDk1dm5zUDNhX0dCemJIZm9fWlpuS2Nhc1pfeU8yRUo1?oc=5"
     },
     {
       "numero": "539-A/2026/1",
@@ -242,9 +236,15 @@
       "data": "2026-12-04",
       "titulo": "Portaria n.º 562-A/2026/1, de 4 de dezembro - Diário da República",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SZlpQUG1HaFQybDVVeHNMaGhqb3M4TksyakVVQ2x3MzZFYlJmdHpBZWRtSmVkUS1PUkJXRnFXWXRlQkJpcjB4TzNlRnUxUTMxRE96NXlnYUwyZkhWdDlvVWxrVDJld1Z4VWNhSXVhWkpBdGdZSGpsb1ln?oc=5"
+    },
+    {
+      "numero": "563-B/2026/1",
+      "data": "2026-12-11",
+      "titulo": "Portaria n.º 563-B/2026/1, de 11 de dezembro - Diário da República",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Sb1Z6YnUzOXJhdTJlckhlYjNMaV9uaV8tZ3VJd3VvU0hNeDNNQTVKbjJ1cjdTb05SYUZKODYzTXhydUt1RHdxZzdQMDYwaHhQVGJlTXdFX21xX09yQXVUSzk4eTNYbXJLOFBBYVB2LTgwZWJYRnVwTndB?oc=5"
     }
   ],
-  "idadeDias": 68,
+  "idadeDias": 69,
   "alarmeIdade": true,
   "alarme": true,
   "motivo": "ambos",
