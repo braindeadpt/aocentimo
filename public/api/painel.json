@@ -1,24 +1,20 @@
 {
-  "geradoEm": "2026-12-13T21:06:54.453Z",
-  "recolhidoEm": "2026-12-13T21:06:54.432Z",
+  "geradoEm": "2026-12-13T22:59:01.935Z",
+  "recolhidoEm": "2026-12-13T22:59:01.919Z",
   "series": [
     {
       "id": "hicp-pt-cp00",
       "rotulo": "hicp-pt-cp00",
-      "valor": 105.13,
+      "valor": 103.67,
       "unidade": "Índice 2025=100",
-      "t": "2026-10",
-      "rotuloAte": "2026-10",
+      "t": "2026-11",
+      "rotuloAte": "2026-11",
       "variacao": {
-        "abs": 3.97,
-        "pct": 0.0392,
-        "periodo": "2025-10"
+        "abs": 3.37,
+        "pct": 0.0336,
+        "periodo": "2025-11"
       },
       "spark": [
-        {
-          "t": "2024-11",
-          "v": 98.2
-        },
         {
           "t": "2024-12",
           "v": 97.92
@@ -109,32 +105,32 @@
         },
         {
           "t": "2026-10",
-          "v": 105.13
+          "v": 105.14
+        },
+        {
+          "t": "2026-11",
+          "v": 103.67
         }
       ],
       "estado": "em-dia",
       "referencia": null,
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=PT&coicop18=TOTAL&unit=I25",
-      "recolhidoEm": "2026-11-13T15:31:46.516Z"
+      "recolhidoEm": "2026-12-13T22:58:45.558Z"
     },
     {
       "id": "inflacao-homologa",
       "rotulo": "inflacao-homologa",
-      "valor": 3.92,
+      "valor": 3.36,
       "unidade": "%",
-      "t": "2026-10",
-      "rotuloAte": "2026-10",
+      "t": "2026-11",
+      "rotuloAte": "2026-11",
       "variacao": {
-        "abs": 1.94,
-        "pct": 0.9798,
-        "periodo": "2025-10"
+        "abs": 1.22,
+        "pct": 0.5701,
+        "periodo": "2025-11"
       },
       "spark": [
-        {
-          "t": "2024-11",
-          "v": 2.68
-        },
         {
           "t": "2024-12",
           "v": 3.11
@@ -225,17 +221,21 @@
         },
         {
           "t": "2026-10",
-          "v": 3.92
+          "v": 3.93
+        },
+        {
+          "t": "2026-11",
+          "v": 3.36
         }
       ],
       "estado": "em-dia",
       "referencia": {
-        "valor": 1.8,
+        "valor": 1.81,
         "rotulo": "mediana 10 anos"
       },
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=PT&coicop18=TOTAL&unit=I25",
-      "recolhidoEm": "2026-11-13T15:31:46.516Z"
+      "recolhidoEm": "2026-12-13T22:58:45.558Z"
     },
     {
       "id": "euribor-3m-mensal",
@@ -821,25 +821,21 @@
       "referencia": null,
       "fonte": "IGCP (oficial) + BPstat Euribor 3M (indicativa)",
       "url": "https://www.igcp.pt/pt/aforristas/produtos-de-aforro/certificados-de-aforro",
-      "recolhidoEm": "2026-12-13T21:06:54.430Z"
+      "recolhidoEm": "2026-12-13T22:59:01.917Z"
     },
     {
       "id": "une-ue27-total",
       "rotulo": "une-ue27-total",
       "valor": 6.2,
       "unidade": "%",
-      "t": "2026-09",
-      "rotuloAte": "2026-09",
+      "t": "2026-10",
+      "rotuloAte": "2026-10",
       "variacao": {
         "abs": 0.2,
         "pct": 0.0333,
-        "periodo": "2025-09"
+        "periodo": "2025-10"
       },
       "spark": [
-        {
-          "t": "2024-10",
-          "v": 5.8
-        },
         {
           "t": "2024-11",
           "v": 5.9
@@ -931,31 +927,31 @@
         {
           "t": "2026-09",
           "v": 6.2
+        },
+        {
+          "t": "2026-10",
+          "v": 6.2
         }
       ],
       "estado": "em-dia",
       "referencia": null,
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&geo=EU27_2020&s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-11-13T15:32:07.722Z"
+      "recolhidoEm": "2026-12-13T22:58:59.800Z"
     },
     {
       "id": "une-pt-total",
       "rotulo": "une-pt-total",
-      "valor": 5.6,
+      "valor": 5.7,
       "unidade": "%",
-      "t": "2026-09",
-      "rotuloAte": "2026-09",
+      "t": "2026-10",
+      "rotuloAte": "2026-10",
       "variacao": {
-        "abs": -0.3,
-        "pct": -0.0508,
-        "periodo": "2025-09"
+        "abs": -0.1,
+        "pct": -0.0172,
+        "periodo": "2025-10"
       },
       "spark": [
-        {
-          "t": "2024-10",
-          "v": 6.5
-        },
         {
           "t": "2024-11",
           "v": 6.6
@@ -994,7 +990,7 @@
         },
         {
           "t": "2025-08",
-          "v": 5.8
+          "v": 5.9
         },
         {
           "t": "2025-09",
@@ -1046,7 +1042,11 @@
         },
         {
           "t": "2026-09",
-          "v": 5.6
+          "v": 5.5
+        },
+        {
+          "t": "2026-10",
+          "v": 5.7
         }
       ],
       "estado": "em-dia",
@@ -1056,25 +1056,21 @@
       },
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&geo=PT&s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-11-13T15:32:06.635Z"
+      "recolhidoEm": "2026-12-13T22:58:59.394Z"
     },
     {
       "id": "une-pt-jovem",
       "rotulo": "une-pt-jovem",
-      "valor": 19.1,
+      "valor": 19.3,
       "unidade": "%",
-      "t": "2026-09",
-      "rotuloAte": "2026-09",
+      "t": "2026-10",
+      "rotuloAte": "2026-10",
       "variacao": {
-        "abs": 0.6,
-        "pct": 0.0324,
-        "periodo": "2025-09"
+        "abs": 0.4,
+        "pct": 0.0212,
+        "periodo": "2025-10"
       },
       "spark": [
-        {
-          "t": "2024-10",
-          "v": 21.3
-        },
         {
           "t": "2024-11",
           "v": 21
@@ -1093,7 +1089,7 @@
         },
         {
           "t": "2025-03",
-          "v": 20.5
+          "v": 20.4
         },
         {
           "t": "2025-04",
@@ -1117,7 +1113,7 @@
         },
         {
           "t": "2025-09",
-          "v": 18.5
+          "v": 18.6
         },
         {
           "t": "2025-10",
@@ -1165,32 +1161,32 @@
         },
         {
           "t": "2026-09",
-          "v": 19.1
+          "v": 19.2
+        },
+        {
+          "t": "2026-10",
+          "v": 19.3
         }
       ],
       "estado": "em-dia",
       "referencia": null,
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&geo=PT&s_adj=SA&age=Y_LT25&unit=PC_ACT&sex=T&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-11-13T15:32:07.586Z"
+      "recolhidoEm": "2026-12-13T22:58:59.584Z"
     },
     {
       "id": "desemprego-gap",
       "rotulo": "desemprego-gap",
-      "valor": -0.6,
+      "valor": -0.5,
       "unidade": "p.p.",
-      "t": "2026-09",
-      "rotuloAte": "2026-09",
+      "t": "2026-10",
+      "rotuloAte": "2026-10",
       "variacao": {
-        "abs": -0.5,
+        "abs": -0.3,
         "pct": null,
-        "periodo": "2025-09"
+        "periodo": "2025-10"
       },
       "spark": [
-        {
-          "t": "2024-10",
-          "v": 0.7
-        },
         {
           "t": "2024-11",
           "v": 0.7
@@ -1229,7 +1225,7 @@
         },
         {
           "t": "2025-08",
-          "v": -0.2
+          "v": -0.1
         },
         {
           "t": "2025-09",
@@ -1281,14 +1277,18 @@
         },
         {
           "t": "2026-09",
-          "v": -0.6
+          "v": -0.7
+        },
+        {
+          "t": "2026-10",
+          "v": -0.5
         }
       ],
       "estado": "em-dia",
       "referencia": null,
       "fonte": "Eurostat — une_rt_m (PT − EU27_2020)",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&geo=PT&s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-12-13T21:06:54.432Z"
+      "recolhidoEm": "2026-12-13T22:59:01.919Z"
     },
     {
       "id": "hpi-pt",
@@ -1404,7 +1404,7 @@
       "referencia": null,
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?format=JSON&geo=PT&purchase=TOTAL&unit=I15_Q&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-11-13T15:32:07.842Z"
+      "recolhidoEm": "2026-12-13T22:59:00.003Z"
     },
     {
       "id": "casa-em-salarios",
@@ -1520,7 +1520,7 @@
       "referencia": null,
       "fonte": "Eurostat — prc_hpi_q ÷ ei_lmlc_q",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?format=JSON&geo=PT&purchase=TOTAL&unit=I15_Q&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-12-13T21:06:54.431Z"
+      "recolhidoEm": "2026-12-13T22:59:01.918Z"
     },
     {
       "id": "pib-pt-homologo",
@@ -1639,7 +1639,7 @@
       },
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&geo=PT&na_item=B1GQ&unit=CLV_PCH_SM&s_adj=SCA&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-11-13T15:32:08.645Z"
+      "recolhidoEm": "2026-12-13T22:59:00.467Z"
     },
     {
       "id": "lci-pt-homologo",
@@ -1755,25 +1755,21 @@
       "referencia": null,
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_lmlc_q?format=JSON&geo=PT&indic=LM-LCI-TOT&nace_r2=B-S&s_adj=SCA&unit=PCH_SM&p_adj=NV&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-11-13T15:32:09.617Z"
+      "recolhidoEm": "2026-12-13T22:59:01.240Z"
     },
     {
       "id": "confianca-pt",
       "rotulo": "confianca-pt",
-      "valor": -26.8,
+      "valor": -24.9,
       "unidade": "saldo",
-      "t": "2026-10",
-      "rotuloAte": "2026-10",
+      "t": "2026-11",
+      "rotuloAte": "2026-11",
       "variacao": {
-        "abs": -13.7,
+        "abs": -9.9,
         "pct": null,
-        "periodo": "2025-10"
+        "periodo": "2025-11"
       },
       "spark": [
-        {
-          "t": "2024-11",
-          "v": -14.3
-        },
         {
           "t": "2024-12",
           "v": -15.7
@@ -1844,7 +1840,7 @@
         },
         {
           "t": "2026-05",
-          "v": -26.2
+          "v": -26.3
         },
         {
           "t": "2026-06",
@@ -1865,13 +1861,17 @@
         {
           "t": "2026-10",
           "v": -26.8
+        },
+        {
+          "t": "2026-11",
+          "v": -24.9
         }
       ],
       "estado": "em-dia",
       "referencia": null,
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bsco_m?format=JSON&geo=PT&indic=BS-CSMCI&s_adj=SA&unit=BAL&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-11-13T15:32:09.491Z"
+      "recolhidoEm": "2026-12-13T22:59:01.013Z"
     },
     {
       "id": "elec-pt-domestico",
@@ -1987,7 +1987,7 @@
       "referencia": null,
       "fonte": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=PT&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-11-13T15:32:10.565Z"
+      "recolhidoEm": "2026-12-13T22:59:01.458Z"
     }
   ]
 }

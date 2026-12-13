@@ -1,16 +1,16 @@
 {
-  "derivadoEm": "2026-12-13T21:06:54.428Z",
+  "derivadoEm": "2026-12-13T22:59:01.916Z",
   "unidade": "Índice 2025=100",
   "series": [
     {
       "id": "confianca-pt",
-      "serieAte": "2026-10",
-      "ultimo": -26.8,
-      "varMensal": 0.1806167400881058,
-      "varHomologa": 1.0458015267175573,
-      "varDesdeInicio": 10.166666666666668,
+      "serieAte": "2026-11",
+      "ultimo": -24.9,
+      "varMensal": -0.07089552238805978,
+      "varHomologa": 0.6599999999999999,
+      "varDesdeInicio": 9.375,
       "desde": "2000-01",
-      "pontos": 322
+      "pontos": 323
     },
     {
       "id": "elec-pt-domestico",
@@ -24,263 +24,263 @@
     },
     {
       "id": "hicp-pt-cp00",
-      "serieAte": "2026-10",
-      "ultimo": 105.13,
-      "varMensal": -0.00019020446980513772,
-      "varHomologa": 0.03924476077500987,
-      "varDesdeInicio": 0.9956340167046317,
+      "serieAte": "2026-11",
+      "ultimo": 103.67,
+      "varMensal": -0.013981358189081214,
+      "varHomologa": 0.03359920239282158,
+      "varDesdeInicio": 0.9679195140470768,
       "desde": "1996-01",
-      "pontos": 370
+      "pontos": 371
     },
     {
       "id": "hicp-pt-cp01",
-      "serieAte": "2026-09",
-      "ultimo": 103.31,
-      "varMensal": 0.004765609803540256,
-      "varHomologa": 0.02358069949469925,
-      "varDesdeInicio": 0.9772248803827752,
+      "serieAte": "2026-10",
+      "ultimo": 103.41,
+      "varMensal": 0.0009679605072112508,
+      "varHomologa": 0.02416559374071504,
+      "varDesdeInicio": 0.9791387559808612,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp0111",
-      "serieAte": "2026-09",
-      "ultimo": 102.23,
-      "varMensal": -0.0007819372495357081,
-      "varHomologa": 0.02342576834517973,
-      "varDesdeInicio": 1.20990056204064,
+      "serieAte": "2026-10",
+      "ultimo": 102.12,
+      "varMensal": -0.0010760050865694945,
+      "varHomologa": 0.017232792110768044,
+      "varDesdeInicio": 1.2075226977950715,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp0112",
-      "serieAte": "2026-09",
-      "ultimo": 103.66,
-      "varMensal": 0.00038602586373279326,
-      "varHomologa": 0.021884858044164027,
-      "varDesdeInicio": 0.9285581395348836,
+      "serieAte": "2026-10",
+      "ultimo": 103.9,
+      "varMensal": 0.0023152614316034065,
+      "varHomologa": 0.01158601888813175,
+      "varDesdeInicio": 0.9330232558139536,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp0113",
-      "serieAte": "2026-09",
-      "ultimo": 111.39,
-      "varMensal": 0.01006528835690968,
-      "varHomologa": 0.10287128712871288,
-      "varDesdeInicio": 1.4475939353988134,
+      "serieAte": "2026-10",
+      "ultimo": 112.1,
+      "varMensal": 0.006374001256845262,
+      "varHomologa": 0.10595895816890287,
+      "varDesdeInicio": 1.4631949022192925,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp0114",
-      "serieAte": "2026-09",
-      "ultimo": 100.68,
-      "varMensal": -0.001388613370362888,
-      "varHomologa": 0.0005963029218843398,
-      "varDesdeInicio": 0.4500936194728503,
+      "serieAte": "2026-10",
+      "ultimo": 101.13,
+      "varMensal": 0.0044696066746125205,
+      "varHomologa": 0.004270109235352459,
+      "varDesdeInicio": 0.45657496759325916,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp0115",
-      "serieAte": "2026-09",
-      "ultimo": 97.41,
-      "varMensal": 0.013526167932577226,
-      "varHomologa": 0.0021604938271604294,
-      "varDesdeInicio": 0.7170809095716553,
+      "serieAte": "2026-10",
+      "ultimo": 96.73,
+      "varMensal": -0.006980802792321042,
+      "varHomologa": 0.0019680961259581284,
+      "varDesdeInicio": 0.7050943063634763,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp0116",
-      "serieAte": "2026-09",
-      "ultimo": 102.16,
-      "varMensal": -0.013994788147862203,
-      "varHomologa": -0.01074852328846712,
-      "varDesdeInicio": 1.2793395805443997,
+      "serieAte": "2026-10",
+      "ultimo": 102.57,
+      "varMensal": 0.004013312451057132,
+      "varHomologa": 0.004701733764325495,
+      "varDesdeInicio": 1.288487282463186,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp0117",
-      "serieAte": "2026-09",
-      "ultimo": 103.8,
-      "varMensal": 0.04081018750626685,
-      "varHomologa": 0.0171484566389025,
-      "varDesdeInicio": 1.434904996481351,
+      "serieAte": "2026-10",
+      "ultimo": 104.53,
+      "varMensal": 0.007032755298651291,
+      "varHomologa": 0.04030652866242035,
+      "varDesdeInicio": 1.4520290874970676,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp0118",
-      "serieAte": "2026-09",
-      "ultimo": 99.24,
-      "varMensal": 0.007001522070015198,
-      "varHomologa": -0.014106894496324277,
-      "varDesdeInicio": 0.6349258649093903,
+      "serieAte": "2026-10",
+      "ultimo": 98.8,
+      "varMensal": -0.004433696090286153,
+      "varHomologa": -0.01886792452830194,
+      "varDesdeInicio": 0.6276771004942339,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp02",
-      "serieAte": "2026-09",
-      "ultimo": 101.77,
-      "varMensal": -0.011365844181076373,
-      "varHomologa": 0.015465974855318271,
-      "varDesdeInicio": 2.0589119326720766,
+      "serieAte": "2026-10",
+      "ultimo": 103.09,
+      "varMensal": 0.012970423503979634,
+      "varHomologa": 0.021400970969979158,
+      "varDesdeInicio": 2.09858731590021,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp03",
-      "serieAte": "2026-09",
-      "ultimo": 102.6,
-      "varMensal": 0.21794871794871795,
-      "varHomologa": -0.019401701232916003,
-      "varDesdeInicio": -0.24151696606786438,
+      "serieAte": "2026-10",
+      "ultimo": 103.13,
+      "varMensal": 0.005165692007797282,
+      "varHomologa": -0.03164319248826295,
+      "varDesdeInicio": -0.2375988763214313,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp04",
-      "serieAte": "2026-09",
-      "ultimo": 103.95,
-      "varMensal": 0.002604166666666628,
-      "varHomologa": 0.034122562674094775,
-      "varDesdeInicio": 1.6039579158316633,
+      "serieAte": "2026-10",
+      "ultimo": 104.81,
+      "varMensal": 0.008273208273208267,
+      "varHomologa": 0.04071095223910246,
+      "varDesdeInicio": 1.625501002004008,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp045",
-      "serieAte": "2026-09",
-      "ultimo": 101.91,
-      "varMensal": 0.0019663749877101844,
-      "varHomologa": 0.01676144866806338,
-      "varDesdeInicio": 1.3877694470477975,
+      "serieAte": "2026-10",
+      "ultimo": 103.83,
+      "varMensal": 0.018840153076243763,
+      "varHomologa": 0.03591739000299306,
+      "varDesdeInicio": 1.4327553889409559,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp05",
-      "serieAte": "2026-09",
-      "ultimo": 102.02,
-      "varMensal": 0.003936233024994996,
-      "varHomologa": 0.018671992011981928,
-      "varDesdeInicio": 0.5213241872949597,
+      "serieAte": "2026-10",
+      "ultimo": 102.28,
+      "varMensal": 0.0025485198980592545,
+      "varHomologa": 0.019740777666999044,
+      "varDesdeInicio": 0.5252013122576796,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp06",
-      "serieAte": "2026-09",
+      "serieAte": "2026-10",
       "ultimo": 103.44,
-      "varMensal": 0.0020342923568729414,
-      "varHomologa": 0.02925373134328356,
+      "varMensal": 0,
+      "varHomologa": 0.02904894548348589,
       "varDesdeInicio": 0.8163301141352062,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp07",
-      "serieAte": "2026-09",
-      "ultimo": 108.59,
-      "varMensal": -0.008310502283104992,
-      "varHomologa": 0.08503197442046369,
-      "varDesdeInicio": 1.3860689958250936,
+      "serieAte": "2026-10",
+      "ultimo": 108.11,
+      "varMensal": -0.004420296528225472,
+      "varHomologa": 0.08196557245796635,
+      "varDesdeInicio": 1.3755218633267414,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp0722",
-      "serieAte": "2026-09",
-      "ultimo": 129.42,
-      "varMensal": 0.05365138809737026,
-      "varHomologa": 0.3031920249723088,
-      "varDesdeInicio": 2.3711904141703566,
+      "serieAte": "2026-10",
+      "ultimo": 130.86,
+      "varMensal": 0.011126564673157365,
+      "varHomologa": 0.3274497869750458,
+      "varDesdeInicio": 2.408700182339151,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp08",
-      "serieAte": "2026-09",
-      "ultimo": 97.49,
-      "varMensal": 0.007544439851178066,
-      "varHomologa": -0.02108645446329961,
-      "varDesdeInicio": -0.25913823238847944,
+      "serieAte": "2026-10",
+      "ultimo": 98.02,
+      "varMensal": 0.0054364550210278095,
+      "varHomologa": 0,
+      "varDesdeInicio": -0.2551105707120602,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp09",
-      "serieAte": "2026-09",
-      "ultimo": 100.09,
-      "varMensal": -0.0293832428238945,
-      "varHomologa": 0.0026044275267956035,
-      "varDesdeInicio": 0.5693007212292255,
+      "serieAte": "2026-10",
+      "ultimo": 100.89,
+      "varMensal": 0.007992806474173216,
+      "varHomologa": 0.016114412327525373,
+      "varDesdeInicio": 0.5818438381937912,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp10",
-      "serieAte": "2026-09",
-      "ultimo": 103.67,
-      "varMensal": 0.00222351121423051,
-      "varHomologa": 0.04600948441126024,
-      "varDesdeInicio": 1.4932659932659935,
+      "serieAte": "2026-10",
+      "ultimo": 106.12,
+      "varMensal": 0.023632680621201916,
+      "varHomologa": 0.0306915306915308,
+      "varDesdeInicio": 1.5521885521885523,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp11",
-      "serieAte": "2026-09",
-      "ultimo": 111.42,
-      "varMensal": 0.01070391872278671,
-      "varHomologa": 0.05671471927162371,
-      "varDesdeInicio": 1.9807383627608344,
+      "serieAte": "2026-10",
+      "ultimo": 109.94,
+      "varMensal": -0.013283073056901849,
+      "varHomologa": 0.07394744554068568,
+      "varDesdeInicio": 1.9411449973247725,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-cp12",
-      "serieAte": "2026-09",
-      "ultimo": 103.62,
-      "varMensal": 0.0018369912017789588,
-      "varHomologa": 0.027364663890541395,
-      "varDesdeInicio": 1.364673664993154,
+      "serieAte": "2026-10",
+      "ultimo": 103.6,
+      "varMensal": -0.00019301293186653378,
+      "varHomologa": 0.02941176470588229,
+      "varDesdeInicio": 1.364217252396166,
       "desde": "1996-01",
-      "pontos": 369
+      "pontos": 370
     },
     {
       "id": "hicp-pt-food",
-      "serieAte": "2026-10",
-      "ultimo": 103.35,
-      "varMensal": 0.0024248302618816685,
-      "varHomologa": 0.023672741679873224,
-      "varDesdeInicio": 1.1160933660933658,
+      "serieAte": "2026-11",
+      "ultimo": 103.87,
+      "varMensal": 0.004836993324949211,
+      "varHomologa": 0.027703571781933427,
+      "varDesdeInicio": 1.1267403767403767,
       "desde": "1996-01",
-      "pontos": 370
+      "pontos": 371
     },
     {
       "id": "hicp-pt-nrg",
-      "serieAte": "2026-10",
-      "ultimo": 118.43,
-      "varMensal": 0.014476614699331952,
-      "varHomologa": 0.19120901227117285,
-      "varDesdeInicio": 1.9191520828198179,
+      "serieAte": "2026-11",
+      "ultimo": 115.94,
+      "varMensal": -0.020942408376963383,
+      "varHomologa": 0.15547139724935213,
+      "varDesdeInicio": 1.857776682277545,
       "desde": "1996-01",
-      "pontos": 370
+      "pontos": 371
     },
     {
       "id": "hicp-pt-tot_x_nrg_food",
-      "serieAte": "2026-10",
-      "ultimo": 104.57,
-      "varMensal": -0.002480206047887104,
-      "varHomologa": 0.03126232741617344,
-      "varDesdeInicio": 0.6587880710659898,
+      "serieAte": "2026-11",
+      "ultimo": 102.53,
+      "varMensal": -0.019508463230371923,
+      "varHomologa": 0.024992502249325203,
+      "varDesdeInicio": 0.6264276649746193,
       "desde": "1999-12",
-      "pontos": 323
+      "pontos": 324
     },
     {
       "id": "hpi-pt",
@@ -314,33 +314,33 @@
     },
     {
       "id": "une-pt-jovem",
-      "serieAte": "2026-09",
-      "ultimo": 19.1,
-      "varMensal": -0.04020100502512549,
-      "varHomologa": 0.03243243243243251,
-      "varDesdeInicio": 0.503937007874016,
+      "serieAte": "2026-10",
+      "ultimo": 19.3,
+      "varMensal": 0.005208333333333408,
+      "varHomologa": 0.021164021164021277,
+      "varDesdeInicio": 0.5196850393700789,
       "desde": "2000-01",
-      "pontos": 321
+      "pontos": 322
     },
     {
       "id": "une-pt-total",
-      "serieAte": "2026-09",
-      "ultimo": 5.6,
-      "varMensal": 0,
-      "varHomologa": -0.05084745762711876,
-      "varDesdeInicio": 0,
+      "serieAte": "2026-10",
+      "ultimo": 5.7,
+      "varMensal": 0.0363636363636364,
+      "varHomologa": -0.01724137931034477,
+      "varDesdeInicio": 0.017857142857142953,
       "desde": "2000-01",
-      "pontos": 321
+      "pontos": 322
     },
     {
       "id": "une-ue27-total",
-      "serieAte": "2026-09",
+      "serieAte": "2026-10",
       "ultimo": 6.2,
       "varMensal": 0,
       "varHomologa": 0.03333333333333336,
       "varDesdeInicio": -0.3608247422680412,
       "desde": "2000-01",
-      "pontos": 321
+      "pontos": 322
     }
   ]
 }

@@ -5,7 +5,7 @@
     "dataset": "nrg_pc_204",
     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=PT&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2000",
     "unidade": "eur_kwh",
-    "recolhidoEm": "2026-11-13T15:32:10.565Z",
+    "recolhidoEm": "2026-12-13T22:59:01.458Z",
     "serieAte": "2026-06-30",
     "frequencia": "semestral",
     "rotuloAte": "2026-S1"

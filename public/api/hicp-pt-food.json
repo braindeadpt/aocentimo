@@ -5,8 +5,8 @@
     "dataset": "prc_hicp_minr",
     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=PT&coicop18=FOOD&unit=I25",
     "unidade": "Índice 2025=100",
-    "recolhidoEm": "2026-11-13T15:32:06.387Z",
-    "serieAte": "2026-10",
+    "recolhidoEm": "2026-12-13T22:58:59.011Z",
+    "serieAte": "2026-11",
     "frequencia": "mensal"
   },
   "series": [
@@ -1488,7 +1488,11 @@
     },
     {
       "t": "2026-10",
-      "v": 103.35
+      "v": 103.37
+    },
+    {
+      "t": "2026-11",
+      "v": 103.87
     }
   ]
 }

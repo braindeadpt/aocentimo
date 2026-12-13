@@ -1,13 +1,9 @@
 {
-  "correuEm": "2026-12-13T21:06:53.946Z",
+  "correuEm": "2026-12-13T22:59:01.459Z",
   "fontes": {
-    "bpstat": {
+    "eurostat": {
       "ok": true,
-      "series": 14
-    },
-    "dgeg": {
-      "ok": true,
-      "series": 3
+      "series": 34
     }
   }
 }

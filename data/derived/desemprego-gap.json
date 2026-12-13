@@ -9,9 +9,9 @@
     "formula": "Taxa de desemprego dessazonalizada PT menos a média UE27, em pontos percentuais.",
     "unidade": "pontos_percentuais",
     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&geo=PT&s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&sinceTimePeriod=2000",
-    "recolhidoEm": "2026-12-13T21:06:54.432Z",
-    "serieAte": "2026-09",
-    "rotuloAte": "2026-09",
+    "recolhidoEm": "2026-12-13T22:59:01.919Z",
+    "serieAte": "2026-10",
+    "rotuloAte": "2026-10",
     "frequencia": "mensal"
   },
   "series": [
@@ -593,11 +593,11 @@
     },
     {
       "t": "2012-01",
-      "v": 4.5
+      "v": 4.6
     },
     {
       "t": "2012-02",
-      "v": 4.9
+      "v": 4.8
     },
     {
       "t": "2012-03",
@@ -937,7 +937,7 @@
     },
     {
       "t": "2019-03",
-      "v": -0.2
+      "v": -0.3
     },
     {
       "t": "2019-04",
@@ -977,7 +977,7 @@
     },
     {
       "t": "2020-01",
-      "v": 0.3
+      "v": 0.2
     },
     {
       "t": "2020-02",
@@ -1245,7 +1245,7 @@
     },
     {
       "t": "2025-08",
-      "v": -0.2
+      "v": -0.1
     },
     {
       "t": "2025-09",
@@ -1297,7 +1297,11 @@
     },
     {
       "t": "2026-09",
-      "v": -0.6
+      "v": -0.7
+    },
+    {
+      "t": "2026-10",
+      "v": -0.5
     }
   ]
 }
