@@ -1,5 +1,5 @@
 {
-  "consultadoEm": "2026-12-11T00:23:08.383Z",
+  "consultadoEm": "2026-12-15T03:51:24.300Z",
   "fontes": [
     {
       "rotulo": "Minutas (atas) da Assembleia Municipal",
@@ -1764,9 +1764,66 @@
       "titulo": "Minuta da Ata, 28.ª reunião, Sessão Extraordinária da Assembleia Municipal do Porto realizada no dia 16 de novembro de 2026.",
       "url": "https://www.cm-porto.pt/files/uploads/cms/20261116_MinutaAta28_Sess%C3%A3oExtAM_L_signed_signed-anon..pdf",
       "data": "2026-11-16"
+    },
+    {
+      "titulo": "RECOMENDAÇÃO “Habitar no Porto: por um programa municipal de habitação a renda moderada para a próxima década”, apresentada pelo Grupo Municipal Partido Socialista.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/01_GMPSD_Mo%C3%A7%C3%A3o_Habita%C3%A7%C3%A3oPorto.pdf",
+      "data": null
+    },
+    {
+      "titulo": "RECOMENDAÇÃO “Pela aplicação efetiva do agravamento do IMI aos imóveis devolutos no Porto”, apresentada pelo Grupo Municipal Bloco de Esquerda.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/10_GMBE_Recomenda%C3%A7%C3%A3oAgravamentoIMI.pdf",
+      "data": null
+    },
+    {
+      "titulo": "RECOMENDAÇÃO “Pela urgente criação do Conselho Local de Habitação e atualização da Estratégia Local de Habitação”, apresentada pelo Grupo Municipal Bloco de Esquerda.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/11_GMBE_RecomendacaoCriacaoConselhoLocalHabitacao.pdf",
+      "data": null
+    },
+    {
+      "titulo": "RECOMENDAÇÃO “Pela reposição da normalidade democrática, pela defesa das instituições autárquicas e pela gestão firme e equidistante do espaço público na cidade do Porto”, apresentada pelo Grupo Municipal Chega.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/12_GMCH_RecomendacaoReposicaoNormalidadeDemocr%C3%A1tica.pdf",
+      "data": null
+    },
+    {
+      "titulo": "RECOMENDAÇÃO “PELO APROFUNDAMENTO DAS COMPETÊNCIAS DO MUNICÍPIO DO PORTO NO ÂMBITO DA CARTA MUNICIPAL DE HABITAÇÃO”, apresentada pelo Grupo Municipal Coligação Democrática Unitária.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/15_GMCDU_RecomendacaoAprofundamentoCompetenciasHabitacao.pdf",
+      "data": null
     }
   ],
-  "novos": [],
-  "destacados": [],
+  "novos": [
+    {
+      "titulo": "RECOMENDAÇÃO “Habitar no Porto: por um programa municipal de habitação a renda moderada para a próxima década”, apresentada pelo Grupo Municipal Partido Socialista.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/01_GMPSD_Mo%C3%A7%C3%A3o_Habita%C3%A7%C3%A3oPorto.pdf",
+      "data": null
+    },
+    {
+      "titulo": "RECOMENDAÇÃO “Pela aplicação efetiva do agravamento do IMI aos imóveis devolutos no Porto”, apresentada pelo Grupo Municipal Bloco de Esquerda.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/10_GMBE_Recomenda%C3%A7%C3%A3oAgravamentoIMI.pdf",
+      "data": null
+    },
+    {
+      "titulo": "RECOMENDAÇÃO “Pela urgente criação do Conselho Local de Habitação e atualização da Estratégia Local de Habitação”, apresentada pelo Grupo Municipal Bloco de Esquerda.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/11_GMBE_RecomendacaoCriacaoConselhoLocalHabitacao.pdf",
+      "data": null
+    },
+    {
+      "titulo": "RECOMENDAÇÃO “Pela reposição da normalidade democrática, pela defesa das instituições autárquicas e pela gestão firme e equidistante do espaço público na cidade do Porto”, apresentada pelo Grupo Municipal Chega.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/12_GMCH_RecomendacaoReposicaoNormalidadeDemocr%C3%A1tica.pdf",
+      "data": null
+    },
+    {
+      "titulo": "RECOMENDAÇÃO “PELO APROFUNDAMENTO DAS COMPETÊNCIAS DO MUNICÍPIO DO PORTO NO ÂMBITO DA CARTA MUNICIPAL DE HABITAÇÃO”, apresentada pelo Grupo Municipal Coligação Democrática Unitária.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/15_GMCDU_RecomendacaoAprofundamentoCompetenciasHabitacao.pdf",
+      "data": null
+    }
+  ],
+  "destacados": [
+    {
+      "titulo": "RECOMENDAÇÃO “Pela aplicação efetiva do agravamento do IMI aos imóveis devolutos no Porto”, apresentada pelo Grupo Municipal Bloco de Esquerda.",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/10_GMBE_Recomenda%C3%A7%C3%A3oAgravamentoIMI.pdf",
+      "data": null
+    }
+  ],
   "accao": "Documento novo da Assembleia Municipal do Porto: abrir docs/VIGILANCIA-IMI-PORTO-2027.md, abrir o PDF e procurar o ponto «fixação das taxas do IMI» (e o IMI Familiar 30/70/140 €). Se a deliberação estiver lá: criar data/fiscal/imi-2027.json conforme a checklist (prazo legal de comunicação à AT: 31 de dezembro, art. 112.º n.º 14 do CIMI)."
 }
