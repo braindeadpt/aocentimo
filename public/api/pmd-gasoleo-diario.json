@@ -5,7 +5,7 @@
     "dataset": "PMD Gasóleo simples (2101)",
     "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=2101&dataIni=2017-01-01&dataFim=2026-12-16",
     "unidade": "eur_litro_media_nacional",
-    "recolhidoEm": "2026-12-16T02:04:08.449Z",
+    "recolhidoEm": "2026-12-16T16:53:47.031Z",
     "serieAte": "2026-12-15"
   },
   "series": [
