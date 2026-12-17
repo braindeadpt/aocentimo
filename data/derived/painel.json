@@ -1,6 +1,6 @@
 {
-  "geradoEm": "2026-12-16T16:53:48.309Z",
-  "recolhidoEm": "2026-12-16T16:53:48.289Z",
+  "geradoEm": "2026-12-17T12:40:30.143Z",
+  "recolhidoEm": "2026-12-17T12:40:30.119Z",
   "series": [
     {
       "id": "hicp-pt-cp00",
@@ -354,7 +354,7 @@
       },
       "fonte": "Banco de Portugal — BPstat",
       "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168436&lang=PT",
-      "recolhidoEm": "2026-12-16T16:53:39.855Z"
+      "recolhidoEm": "2026-12-17T12:40:22.580Z"
     },
     {
       "id": "euribor-12m-mensal",
@@ -473,25 +473,21 @@
       },
       "fonte": "Banco de Portugal — BPstat",
       "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168437&lang=PT",
-      "recolhidoEm": "2026-12-16T16:53:40.891Z"
+      "recolhidoEm": "2026-12-17T12:40:23.610Z"
     },
     {
       "id": "pmd-gasoleo-diario",
       "rotulo": "pmd-gasoleo-diario",
-      "valor": 1.9156,
+      "valor": 1.9133,
       "unidade": "€/L",
-      "t": "2026-12-15",
-      "rotuloAte": "2026-12-15",
+      "t": "2026-12-16",
+      "rotuloAte": "2026-12-16",
       "variacao": {
-        "abs": -0.205,
-        "pct": -0.0967,
-        "periodo": "2026-11-15"
+        "abs": -0.1646,
+        "pct": -0.0792,
+        "periodo": "2026-11-16"
       },
       "spark": [
-        {
-          "t": "2026-11-22",
-          "v": 2.0689
-        },
         {
           "t": "2026-11-23",
           "v": 2.0401
@@ -583,31 +579,31 @@
         {
           "t": "2026-12-15",
           "v": 1.9156
+        },
+        {
+          "t": "2026-12-16",
+          "v": 1.9133
         }
       ],
       "estado": "em-dia",
       "referencia": null,
       "fonte": "DGEG — Preços dos Combustíveis",
-      "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=2101&dataIni=2017-01-01&dataFim=2026-12-16",
-      "recolhidoEm": "2026-12-16T16:53:47.031Z"
+      "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=2101&dataIni=2017-01-01&dataFim=2026-12-17",
+      "recolhidoEm": "2026-12-17T12:40:28.621Z"
     },
     {
       "id": "pmd-gasolina95-diario",
       "rotulo": "pmd-gasolina95-diario",
-      "valor": 1.8353,
+      "valor": 1.8347,
       "unidade": "€/L",
-      "t": "2026-12-15",
-      "rotuloAte": "2026-12-15",
+      "t": "2026-12-16",
+      "rotuloAte": "2026-12-16",
       "variacao": {
-        "abs": -0.0712,
-        "pct": -0.0373,
-        "periodo": "2026-11-15"
+        "abs": -0.0522,
+        "pct": -0.0277,
+        "periodo": "2026-11-16"
       },
       "spark": [
-        {
-          "t": "2026-11-22",
-          "v": 1.8801
-        },
         {
           "t": "2026-11-23",
           "v": 1.8555
@@ -699,13 +695,17 @@
         {
           "t": "2026-12-15",
           "v": 1.8353
+        },
+        {
+          "t": "2026-12-16",
+          "v": 1.8347
         }
       ],
       "estado": "em-dia",
       "referencia": null,
       "fonte": "DGEG — Preços dos Combustíveis",
-      "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=3201&dataIni=2017-01-01&dataFim=2026-12-16",
-      "recolhidoEm": "2026-12-16T16:53:47.564Z"
+      "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=3201&dataIni=2017-01-01&dataFim=2026-12-17",
+      "recolhidoEm": "2026-12-17T12:40:29.245Z"
     },
     {
       "id": "ca-base",
@@ -821,7 +821,7 @@
       "referencia": null,
       "fonte": "IGCP (oficial) + BPstat Euribor 3M (indicativa)",
       "url": "https://www.igcp.pt/pt/aforristas/produtos-de-aforro/certificados-de-aforro",
-      "recolhidoEm": "2026-12-16T16:53:48.288Z"
+      "recolhidoEm": "2026-12-17T12:40:30.117Z"
     },
     {
       "id": "une-ue27-total",
@@ -1288,7 +1288,7 @@
       "referencia": null,
       "fonte": "Eurostat — une_rt_m (PT − EU27_2020)",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&geo=PT&s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-12-16T16:53:48.289Z"
+      "recolhidoEm": "2026-12-17T12:40:30.119Z"
     },
     {
       "id": "hpi-pt",
@@ -1520,7 +1520,7 @@
       "referencia": null,
       "fonte": "Eurostat — prc_hpi_q ÷ ei_lmlc_q",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?format=JSON&geo=PT&purchase=TOTAL&unit=I15_Q&sinceTimePeriod=2000",
-      "recolhidoEm": "2026-12-16T16:53:48.289Z"
+      "recolhidoEm": "2026-12-17T12:40:30.118Z"
     },
     {
       "id": "pib-pt-homologo",
