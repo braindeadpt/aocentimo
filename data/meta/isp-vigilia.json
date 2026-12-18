@@ -1,19 +1,23 @@
 {
-  "consultadoEm": "2026-12-13T23:39:25.223Z",
+  "consultadoEm": "2026-12-18T20:44:59.426Z",
   "fonteUrl": "https://news.google.com/rss/search?q=ISP+site%3Adiariodarepublica.pt&hl=pt-PT&gl=PT&ceid=PT%3Apt",
   "nota": "Feed RSS do Google Notícias restrito ao DR; o DR não é legível por máquina (só shell JS).",
   "ultimaPortariaFeed": {
-    "numero": "563-B/2026/1",
-    "data": "2026-12-11",
-    "titulo": "Portaria n.º 563-B/2026/1, de 11 de dezembro - Diário da República",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Sb1Z6YnUzOXJhdTJlckhlYjNMaV9uaV8tZ3VJd3VvU0hNeDNNQTVKbjJ1cjdTb05SYUZKODYzTXhydUt1RHdxZzdQMDYwaHhQVGJlTXdFX21xX09yQXVUSzk4eTNYbXJLOFBBYVB2LTgwZWJYRnVwTndB?oc=5"
+    "numero": "579-A/2026/1",
+    "data": "2026-12-18",
+    "titulo": "Portaria n.º 579-A/2026/1, de 18 de dezembro - Diário da República",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RbTEyQnF2YVdBRVhnSGtPeW5feU5sYmQtc2xqZ2dCaWxhUUdzaENJdzhRRTZMUmVOUjBaUXNhVjRwc01GbnNNMjlaUDBkQkdtQ0lFNktIZFo0MzVlUXZXNmJxMnZfcWNraUQ5ZkNSMXhWYXdQQ3lZdUdn?oc=5"
   },
-  "ultimaReportada": "563-B/2026/1",
+  "ultimaReportada": "579-A/2026/1",
   "ispJson": {
     "vigencia": "2026-10-05",
     "portaria": "448-A/2026/1"
   },
   "aConferir": [
+    {
+      "titulo": "Decreto-Lei n.º 261-A/91, de 25 de julho - Diário da República",
+      "data": "2023-07-04"
+    },
     {
       "titulo": "Revisão e fixação dos valores das taxas do imposto sobre os produtos petrolíferos e energéticos - Diário da República",
       "data": "2023-06-13"
@@ -47,10 +51,6 @@
       "data": "2026-10-08"
     },
     {
-      "titulo": "Decreto-Lei n.º 261-A/91, de 25 de julho - Diário da República",
-      "data": "2023-07-04"
-    },
-    {
       "titulo": "Lei n.º 12-B/2026, de 15 de abril - Diário da República",
       "data": "2026-04-15"
     },
@@ -59,8 +59,12 @@
       "data": "2023-06-20"
     },
     {
-      "titulo": "Fixa os valores das taxas do imposto sobre os produtos petrolíferos e energéticos - Diário da República",
-      "data": "2023-06-13"
+      "titulo": "FINANÇAS E AMBIENTE E AÇÃO CLIMÁTICA - Diário da República",
+      "data": "2022-03-11"
+    },
+    {
+      "titulo": "PARTE B PARTE C - Diário da República",
+      "data": "2006-10-02"
     },
     {
       "titulo": "1.ª série • SUPLEMENTO - Diário da República",
@@ -75,8 +79,8 @@
       "data": "2023-06-07"
     },
     {
-      "titulo": "Atualiza o valor das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos - Diário da República",
-      "data": "2023-06-13"
+      "titulo": "Resolução n.º 44/2024, de 4 de junho - Diário da República",
+      "data": "2024-06-06"
     },
     {
       "titulo": "Regulamento n.º 17/2001, de 18 de agosto - Diário da República",
@@ -91,22 +95,6 @@
       "data": "2024-02-28"
     },
     {
-      "titulo": "Decreto-Lei n.º 124/94, de 18 de maio - Diário da República",
-      "data": "2023-06-20"
-    },
-    {
-      "titulo": "Portaria n.º 669-A/99, de 18 de agosto - Diário da República",
-      "data": "2023-07-12"
-    },
-    {
-      "titulo": "Código dos Impostos Especiais de Consumo - CIEC - Diário da República",
-      "data": "2023-06-03"
-    },
-    {
-      "titulo": "Altera a designação do Instituto de Seguros de Portugal para Autoridade de Supervisão de Seguros e Fundos de Pensões e aprova os estatutos desta entidade - Diário da República",
-      "data": "2023-06-05"
-    },
-    {
       "titulo": "Norma regulamentar do Instituto de Seguros de Portugal n.º 16/2007-R, de 29 de janeiro - Diário da República",
       "data": "2023-06-04"
     },
@@ -115,8 +103,20 @@
       "data": "2026-03-31"
     },
     {
+      "titulo": "Altera a designação do Instituto de Seguros de Portugal para Autoridade de Supervisão de Seguros e Fundos de Pensões e aprova os estatutos desta entidade - Diário da República",
+      "data": "2023-06-05"
+    },
+    {
+      "titulo": "Código dos Impostos Especiais de Consumo - CIEC - Diário da República",
+      "data": "2023-06-03"
+    },
+    {
       "titulo": "N.o 144 — 24-6-1996 DIÁRIO DA REPÚBLICA — I SÉRIE-B Artigo 3.o O factor de correcção para o mercado português (FC) ass - Diário da República",
       "data": "2026-03-23"
+    },
+    {
+      "titulo": "Decreto-Lei n.º 171/87, de 20 de abril - Diário da República",
+      "data": "2023-08-01"
     },
     {
       "titulo": "Diário da República n.º 242/1992, Série II de 1992-10-20 | DR - Diário da República",
@@ -127,20 +127,12 @@
       "data": "2023-09-04"
     },
     {
-      "titulo": "1679 MINISTÉRIOS DAS FINANÇAS E DA AGRICULTURA, DO DESENVOLVIMENTO RURAL E DAS PESCAS - Diário da República",
-      "data": "2026-04-14"
-    },
-    {
-      "titulo": "PARTE E - Diário da República",
-      "data": "2012-04-26"
+      "titulo": "7824 MINISTÉRIOS DAS FINANÇAS E DA ADMINISTRAÇÃO PÚBLICA E DO TRABALHO E DA SOLIDARIEDADE SOCIAL MINISTÉRIO DA DEFESA NACI - Diário da República",
+      "data": "2006-05-31"
     },
     {
       "titulo": "Análise Jurídica - Diário da República",
       "data": "2026-06-16"
-    },
-    {
-      "titulo": "Diário da República n.º 189/1992, Série II de 1992-08-18 - Diário da República",
-      "data": "2023-08-22"
     },
     {
       "titulo": "Despacho n.º 12554/2025, de 27 de outubro - Diário da República",
@@ -151,28 +143,28 @@
       "data": "2014-04-11"
     },
     {
-      "titulo": "Altera temporária dos limites mínimos das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos - Diário da República",
-      "data": "2026-10-21"
+      "titulo": "FUNDO DE PENSÕES DOS TRABALHADORES DO INSTITUTO DE SEGUROS DE PORTUGAL - Diário da República",
+      "data": "2024-01-08"
     },
     {
-      "titulo": "Acordão de 2023-03-02 (Processo nº 990/17.4BELRS), de 2 de março - Diário da República",
-      "data": "2023-03-02"
+      "titulo": "Altera temporária dos limites mínimos das taxas unitárias do imposto sobre os produtos petrolíferos e energéticos - Diário da República",
+      "data": "2026-10-21"
     },
     {
       "titulo": "Decreto-Lei n.º 71/2008, de 15 de abril - Diário da República",
       "data": "2023-06-06"
     },
     {
-      "titulo": "Regime transitório do período de liquidação de desvios e do ajustamento trimestral do preço de banda de regulação secundária - Diário da República",
-      "data": "2026-09-23"
+      "titulo": "Decreto-Lei n.º 47/2024, de 17 de julho - Diário da República",
+      "data": "2024-07-17"
     },
     {
       "titulo": "Medidas excecionais e temporárias de resposta ao aumento dos preços dos combustíveis - Diário da República",
       "data": "2023-12-28"
     },
     {
-      "titulo": "Decreto-Lei n.º 47/2024, de 17 de julho - Diário da República",
-      "data": "2024-07-17"
+      "titulo": "Regime transitório do período de liquidação de desvios e do ajustamento trimestral do preço de banda de regulação secundária - Diário da República",
+      "data": "2026-09-23"
     },
     {
       "titulo": "Diretiva n.º 20/2024, de 27 de novembro - Diário da República",
@@ -185,6 +177,18 @@
     {
       "titulo": "Análise Jurídica - Diário da República",
       "data": "2026-07-20"
+    },
+    {
+      "titulo": "N.º 154 — 11 de Agosto de 2011 - Diário da República",
+      "data": "2024-04-30"
+    },
+    {
+      "titulo": "Decreto-Lei n.º 336/85, de 21 de agosto - Diário da República",
+      "data": "2023-06-06"
+    },
+    {
+      "titulo": "Decreto-Lei n.º 66/2006, de 22 de março - Diário da República",
+      "data": "2006-03-22"
     }
   ],
   "accao": "Há novas: abrir a issue, confirmar cada portaria no DR, ler o art. 2.º e atualizar data/fiscal/isp.json (vigencia, fonte, fonteUrl, ispELitro, nota) com os testes. O alarme nunca é dado.",
@@ -226,25 +230,25 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16TTVSZ0hNV3hxUU9sV05ZTHdSU2Npb2RjYTB6SUY3LXhfVTZ6eFA1Q0VfUTUzQks0d09qV0tUd1UwX21xdEhENGNzX25XM29oRjI2cDk1dm5zUDNhX0dCemJIZm9fWlpuS2Nhc1pfeU8yRUo1?oc=5"
     },
     {
-      "numero": "539-A/2026/1",
-      "data": "2026-11-27",
-      "titulo": "Portaria n.º 539-A/2026/1, de 27 de novembro - Diário da República",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pY1lxdnpGMkVrOXdkeUI4ZlBtR3dUMGFQWnRRcFlzWWpqV3RNYThBaVVOY1pWYjVXOHE5VmNyaHFoXzZKVFhWd1NnZVBCcjBBeVFiazB3ZHgtdDU3b095dVJqbkZ0YjhsMnFIV19BdUNOUHZz?oc=5"
-    },
-    {
       "numero": "562-A/2026/1",
       "data": "2026-12-04",
       "titulo": "Portaria n.º 562-A/2026/1, de 4 de dezembro - Diário da República",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SZlpQUG1HaFQybDVVeHNMaGhqb3M4TksyakVVQ2x3MzZFYlJmdHpBZWRtSmVkUS1PUkJXRnFXWXRlQkJpcjB4TzNlRnUxUTMxRE96NXlnYUwyZkhWdDlvVWxrVDJld1Z4VWNhSXVhWkpBdGdZSGpsb1ln?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpWmZoUFdNOGY3ZE9kWkx4eVVKM19CejdyMXVWdGNqdnJraXdVcGRwRFFsd0R6YWFCcmQ5ZDkxd21vdUNvZUdoUm5fRkFZbHdhSUpodjJuMS1SMDh3Wmprc3l6d1k2cUdqRGR6Q2h4TXEtQXhB?oc=5"
     },
     {
       "numero": "563-B/2026/1",
       "data": "2026-12-11",
       "titulo": "Portaria n.º 563-B/2026/1, de 11 de dezembro - Diário da República",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Sb1Z6YnUzOXJhdTJlckhlYjNMaV9uaV8tZ3VJd3VvU0hNeDNNQTVKbjJ1cjdTb05SYUZKODYzTXhydUt1RHdxZzdQMDYwaHhQVGJlTXdFX21xX09yQXVUSzk4eTNYbXJLOFBBYVB2LTgwZWJYRnVwTndB?oc=5"
+    },
+    {
+      "numero": "579-A/2026/1",
+      "data": "2026-12-18",
+      "titulo": "Portaria n.º 579-A/2026/1, de 18 de dezembro - Diário da República",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RbTEyQnF2YVdBRVhnSGtPeW5feU5sYmQtc2xqZ2dCaWxhUUdzaENJdzhRRTZMUmVOUjBaUXNhVjRwc01GbnNNMjlaUDBkQkdtQ0lFNktIZFo0MzVlUXZXNmJxMnZfcWNraUQ5ZkNSMXhWYXdQQ3lZdUdn?oc=5"
     }
   ],
-  "idadeDias": 69,
+  "idadeDias": 74,
   "alarmeIdade": true,
   "alarme": true,
   "motivo": "ambos",
