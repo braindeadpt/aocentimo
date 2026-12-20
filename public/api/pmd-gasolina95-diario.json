@@ -3,10 +3,10 @@
     "id": "pmd-gasolina95-diario",
     "fonte": "DGEG — Preços dos Combustíveis",
     "dataset": "PMD Gasolina simples 95 (3201)",
-    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=3201&dataIni=2017-01-01&dataFim=2026-12-19",
+    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=3201&dataIni=2017-01-01&dataFim=2026-12-20",
     "unidade": "eur_litro_media_nacional",
-    "recolhidoEm": "2026-12-19T11:42:27.619Z",
-    "serieAte": "2026-12-18"
+    "recolhidoEm": "2026-12-20T11:50:11.232Z",
+    "serieAte": "2026-12-19"
   },
   "series": [
     {
@@ -14564,6 +14564,10 @@
     {
       "t": "2026-12-18",
       "v": 1.834
+    },
+    {
+      "t": "2026-12-19",
+      "v": 1.832
     }
   ]
 }
