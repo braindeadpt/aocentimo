@@ -5,7 +5,7 @@
     "dataset": "serie 13168439 (Mercado monetário)",
     "url": "https://bpstat.bportugal.pt/api/observations/?series_ids=13168439&lang=PT",
     "unidade": "percentagem_media_mensal",
-    "recolhidoEm": "2026-12-22T13:43:07.808Z",
+    "recolhidoEm": "2026-12-23T13:23:36.117Z",
     "serieAte": "2026-11"
   },
   "series": [
