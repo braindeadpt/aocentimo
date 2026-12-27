@@ -1,14 +1,14 @@
 {
-  "consultadoEm": "2026-12-25T21:29:06.891Z",
+  "consultadoEm": "2026-12-27T15:14:23.382Z",
   "fonteUrl": "https://news.google.com/rss/search?q=ISP+site%3Adiariodarepublica.pt&hl=pt-PT&gl=PT&ceid=PT%3Apt",
   "nota": "Feed RSS do Google Notícias restrito ao DR; o DR não é legível por máquina (só shell JS).",
   "ultimaPortariaFeed": {
-    "numero": "583-A/2026/1",
-    "data": "2026-12-23",
-    "titulo": "Portaria n.º 583-A/2026/1, de 23 de dezembro - Diário da República",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWWV3TlZnVk44RDRWTWprXzZqZ1VjaG9sYWlIS2tvc3NkR3hOMEhETURPaUtlNGlKUFVYTjI5S05nVUtsTXZ2ZUFvRmJpSHNaMFNHbHBnVmhOaVJlR1JVNE9pWjlQai1HS2hTZHlJd1ctRzBXMVdlcm9R?oc=5"
+    "numero": "579-A/2026/1",
+    "data": "2026-12-18",
+    "titulo": "Portaria n.º 579-A/2026/1, de 18 de dezembro - Diário da República",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RbTEyQnF2YVdBRVhnSGtPeW5feU5sYmQtc2xqZ2dCaWxhUUdzaENJdzhRRTZMUmVOUjBaUXNhVjRwc01GbnNNMjlaUDBkQkdtQ0lFNktIZFo0MzVlUXZXNmJxMnZfcWNraUQ5ZkNSMXhWYXdQQ3lZdUdn?oc=5"
   },
-  "ultimaReportada": "583-A/2026/1",
+  "ultimaReportada": "579-A/2026/1",
   "ispJson": {
     "vigencia": "2026-10-05",
     "portaria": "448-A/2026/1"
@@ -51,7 +51,7 @@
       "data": "2023-06-07"
     },
     {
-      "titulo": "Análise Jurídica - Informações Gerais - Decreto-Lei n.º 199/2026, de 7 de outubro - Diário da República",
+      "titulo": "Análise Jurídica - Decreto-Lei n.º 199/2026 - Diário da República",
       "data": "2026-10-08"
     },
     {
@@ -72,15 +72,11 @@
     },
     {
       "titulo": "1.ª série • SUPLEMENTO - Diário da República",
-      "data": "2026-11-27"
+      "data": "2026-11-20"
     },
     {
       "titulo": "Decreto-Lei n.º 123/94, de 18 de maio - Diário da República",
       "data": "2023-06-14"
-    },
-    {
-      "titulo": "Decreto-Lei n.º 251/97, de 26 de setembro - Diário da República",
-      "data": "2023-06-07"
     },
     {
       "titulo": "Resolução n.º 44/2024, de 4 de junho - Diário da República",
@@ -97,6 +93,10 @@
     {
       "titulo": "Lei n.º 10-A/2022, de 28 de abril - Diário da República",
       "data": "2023-06-05"
+    },
+    {
+      "titulo": "Regulamento n.º 9/2002, de 31 de janeiro - Diário da República",
+      "data": "2023-06-09"
     },
     {
       "titulo": "Resolução n.º 35/2012, de 4 de setembro - Diário da República",
@@ -127,10 +127,6 @@
       "data": "2023-06-05"
     },
     {
-      "titulo": "N.o 144 — 24-6-1996 DIÁRIO DA REPÚBLICA — I SÉRIE-B Artigo 3.o O factor de correcção para o mercado português (FC) ass - Diário da República",
-      "data": "2026-03-23"
-    },
-    {
       "titulo": "Decreto-Lei n.º 171/87, de 20 de abril - Diário da República",
       "data": "2023-08-01"
     },
@@ -159,6 +155,10 @@
       "data": "2023-06-06"
     },
     {
+      "titulo": "Diário da República n.º 189/1992, Série II de 1992-08-18 - Diário da República",
+      "data": "2023-08-22"
+    },
+    {
       "titulo": "PARTE E - Diário da República",
       "data": "2014-04-11"
     },
@@ -181,14 +181,6 @@
     {
       "titulo": "Análise Jurídica - Diário da República",
       "data": "2026-07-20"
-    },
-    {
-      "titulo": "Diretiva n.º 20/2024, de 27 de novembro - Diário da República",
-      "data": "2024-11-27"
-    },
-    {
-      "titulo": "N.º 154 — 11 de Agosto de 2011 - Diário da República",
-      "data": "2024-04-30"
     }
   ],
   "accao": "Há novas: abrir a issue, confirmar cada portaria no DR, ler o art. 2.º e atualizar data/fiscal/isp.json (vigencia, fonte, fonteUrl, ispELitro, nota) com os testes. O alarme nunca é dado.",
@@ -245,16 +237,10 @@
       "numero": "579-A/2026/1",
       "data": "2026-12-18",
       "titulo": "Portaria n.º 579-A/2026/1, de 18 de dezembro - Diário da República",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FSmhPTjlmS04wTlNaZEpjYjZtVjU5WGNHN2I1cldDOE9wRGUxSDhhR3gyTEg4LTRybjRRSFNCaklkbkpiQ09yS0MxU1g1S05renlRdHlqdkdkVW4wWVZRdmpXVi16VWRrblh0TzhreXFVZGE2?oc=5"
-    },
-    {
-      "numero": "583-A/2026/1",
-      "data": "2026-12-23",
-      "titulo": "Portaria n.º 583-A/2026/1, de 23 de dezembro - Diário da República",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iWWV3TlZnVk44RDRWTWprXzZqZ1VjaG9sYWlIS2tvc3NkR3hOMEhETURPaUtlNGlKUFVYTjI5S05nVUtsTXZ2ZUFvRmJpSHNaMFNHbHBnVmhOaVJlR1JVNE9pWjlQai1HS2hTZHlJd1ctRzBXMVdlcm9R?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RbTEyQnF2YVdBRVhnSGtPeW5feU5sYmQtc2xqZ2dCaWxhUUdzaENJdzhRRTZMUmVOUjBaUXNhVjRwc01GbnNNMjlaUDBkQkdtQ0lFNktIZFo0MzVlUXZXNmJxMnZfcWNraUQ5ZkNSMXhWYXdQQ3lZdUdn?oc=5"
     }
   ],
-  "idadeDias": 81,
+  "idadeDias": 83,
   "alarmeIdade": true,
   "alarme": true,
   "motivo": "ambos",
