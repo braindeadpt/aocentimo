@@ -3,10 +3,10 @@
     "id": "pmd-gasoleo-diario",
     "fonte": "DGEG — Preços dos Combustíveis",
     "dataset": "PMD Gasóleo simples (2101)",
-    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=2101&dataIni=2017-01-01&dataFim=2026-12-27",
+    "url": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=2101&dataIni=2017-01-01&dataFim=2026-12-28",
     "unidade": "eur_litro_media_nacional",
-    "recolhidoEm": "2026-12-27T12:53:13.611Z",
-    "serieAte": "2026-12-26"
+    "recolhidoEm": "2026-12-28T15:55:57.953Z",
+    "serieAte": "2026-12-27"
   },
   "series": [
     {
@@ -14596,6 +14596,10 @@
     {
       "t": "2026-12-26",
       "v": 1.915
+    },
+    {
+      "t": "2026-12-27",
+      "v": 1.9154
     }
   ]
 }
