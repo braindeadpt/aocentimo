@@ -1,7 +1,7 @@
 {
   "nome": "AO CÊNTIMO — dados abertos",
   "descricao": "Séries estáticas geradas a partir de fontes oficiais (Eurostat, BPstat, DGEG, IGCP, AT). Atualizadas a cada build.",
-  "geradoEm": "2026-12-29T14:45:51.902Z",
+  "geradoEm": "2026-12-30T13:53:37.673Z",
   "endpoints": [
     {
       "path": "/api/deposito-prazo-ate1a-mensal.json",
